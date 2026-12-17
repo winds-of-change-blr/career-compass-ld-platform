@@ -1,0 +1,138 @@
+{
+  "employee": {
+    "role": "employee",
+    "visible": [
+      "evaluation_criteria",
+      "own_skill_gaps",
+      "plan",
+      "timeline"
+    ],
+    "masked": [],
+    "denied": [
+      "_pid",
+      "appraisal_summary",
+      "calendar_busy_free",
+      "calendar_details",
+      "interview_feedback_raw",
+      "peer_360_raw",
+      "peer_360_summary",
+      "promotion_committee_notes",
+      "readiness_score",
+      "skill_gaps"
+    ]
+  },
+  "reporting_manager": {
+    "role": "reporting_manager",
+    "visible": [
+      "calendar_busy_free",
+      "calendar_details",
+      "evaluation_criteria",
+      "peer_360_raw",
+      "plan",
+      "skill_gaps",
+      "timeline"
+    ],
+    "masked": [
+      "calendar_details",
+      "peer_360_raw"
+    ],
+    "denied": [
+      "_pid",
+      "appraisal_summary",
+      "interview_feedback_raw",
+      "own_skill_gaps",
+      "peer_360_summary",
+      "promotion_committee_notes",
+      "readiness_score"
+    ]
+  },
+  "ld_partner": {
+    "role": "ld_partner",
+    "visible": [
+      "evaluation_criteria",
+      "peer_360_raw",
+      "plan",
+      "skill_gaps",
+      "timeline"
+    ],
+    "masked": [
+      "peer_360_raw"
+    ],
+    "denied": [
+      "_pid",
+      "appraisal_summary",
+      "calendar_busy_free",
+      "calendar_details",
+      "interview_feedback_raw",
+      "own_skill_gaps",
+      "peer_360_summary",
+      "promotion_committee_notes",
+      "readiness_score"
+    ]
+  },
+  "sme_assessor": {
+    "role": "sme_assessor",
+    "visible": [
+      "evaluation_criteria"
+    ],
+    "masked": [],
+    "denied": [
+      "_pid",
+      "appraisal_summary",
+      "calendar_busy_free",
+      "calendar_details",
+      "interview_feedback_raw",
+      "own_skill_gaps",
+      "peer_360_raw",
+      "peer_360_summary",
+      "plan",
+      "promotion_committee_notes",
+      "readiness_score",
+      "skill_gaps",
+      "timeline"
+    ]
+  },
+  "promotion_committee": {
+    "role": "promotion_committee",
+    "visible": [
+      "appraisal_summary",
+      "evaluation_criteria",
+      "peer_360_summary",
+      "plan",
+      "promotion_committee_notes",
+      "readiness_score",
+      "skill_gaps"
+    ],
+    "masked": [],
+    "denied": [
+      "_pid",
+      "calendar_busy_free",
+      "calendar_details",
+      "interview_feedback_raw",
+      "own_skill_gaps",
+      "peer_360_raw",
+      "timeline"
+    ]
+  },
+  "data_steward": {
+    "role": "data_steward",
+    "visible": [],
+    "masked": [],
+    "denied": [
+      "_pid",
+      "appraisal_summary",
+      "calendar_busy_free",
+      "calendar_details",
+      "evaluation_criteria",
+      "interview_feedback_raw",
+      "own_skill_gaps",
+      "peer_360_raw",
+      "peer_360_summary",
+      "plan",
+      "promotion_committee_notes",
+      "readiness_score",
+      "skill_gaps",
+      "timeline"
+    ]
+  }
+}

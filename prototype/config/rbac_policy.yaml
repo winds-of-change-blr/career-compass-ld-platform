@@ -1,0 +1,30 @@
+# Field-level RBAC aligned with DPDP Act 2023 purpose limitation + HR governance.
+# "deny" fields are removed; "mask" fields are replaced with a summary/placeholder.
+version: "rbac-2026.10"
+roles:
+  employee:
+    description: Data principal viewing own plan
+    allow: [plan, evaluation_criteria, timeline, own_skill_gaps, unsaid_expectations]
+    deny: [interview_feedback_raw, promotion_committee_notes, peer_360_raw, readiness_score, calendar_details_others]
+  reporting_manager:
+    description: Hiring / reporting / PoC manager for own reports only
+    allow: [plan, evaluation_criteria, timeline, skill_gaps, unsaid_expectations, interview_feedback_summary, calendar_busy_free]
+    mask: [peer_360_raw, calendar_details]
+    deny: [promotion_committee_notes, interview_feedback_raw]
+  ld_partner:
+    description: L&D partner curating plans across a business unit
+    allow: [plan, evaluation_criteria, timeline, skill_gaps, aggregate_metrics]
+    mask: [interview_feedback_summary, peer_360_raw]
+    deny: [promotion_committee_notes, calendar_details, readiness_score]
+  sme_assessor:
+    description: Subject-matter expert scoring module evaluations
+    allow: [evaluation_criteria, submitted_evidence, module_scope]
+    deny: [interview_feedback_raw, peer_360_raw, promotion_committee_notes, calendar_details, readiness_score, skill_gaps]
+  promotion_committee:
+    description: Promotion panel (Case 2 track only), decision is human-only
+    allow: [plan, evaluation_criteria, skill_gaps, readiness_score, peer_360_summary, appraisal_summary, promotion_committee_notes]
+    deny: [calendar_details, interview_feedback_raw]
+  data_steward:
+    description: Resolves quarantined records; sees reason codes, not content
+    allow: [quarantine_reasons, provenance, record_hashes]
+    deny: [interview_feedback_raw, peer_360_raw, promotion_committee_notes, calendar_details]

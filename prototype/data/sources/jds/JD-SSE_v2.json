@@ -1,0 +1,40 @@
+{
+  "jd_id": "JD-SSE",
+  "version": 2,
+  "status": "active",
+  "effective_from": "2025-04-01",
+  "title": "Senior Software Engineer",
+  "summary": "Design and deliver payment services in Java/Spring; participate in on-call; mentor engineers.",
+  "requirements": [
+    {
+      "skill": "java",
+      "level": 4,
+      "priority": "must"
+    },
+    {
+      "skill": "sql",
+      "level": 3,
+      "priority": "must"
+    },
+    {
+      "skill": "incident_management",
+      "level": 3,
+      "priority": "must"
+    },
+    {
+      "skill": "design_reviews",
+      "level": 2,
+      "priority": "should"
+    },
+    {
+      "skill": "coaching_mentoring",
+      "level": 2,
+      "priority": "should"
+    },
+    {
+      "skill": "git",
+      "level": 3,
+      "priority": "should"
+    }
+  ]
+}

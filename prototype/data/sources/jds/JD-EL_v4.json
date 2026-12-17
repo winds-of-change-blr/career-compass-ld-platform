@@ -1,0 +1,66 @@
+{
+  "jd_id": "JD-EL",
+  "version": 4,
+  "status": "active",
+  "effective_from": "2026-07-01",
+  "title": "Engineering Lead",
+  "summary": "Lead a team of 6-8 engineers: set technical direction, run design reviews and RFCs, coach and delegate, hire, own roadmap and estimation, act as incident commander and manage cloud cost.",
+  "requirements": [
+    {
+      "skill": "technical_leadership",
+      "level": 3,
+      "priority": "must"
+    },
+    {
+      "skill": "design_reviews",
+      "level": 3,
+      "priority": "must"
+    },
+    {
+      "skill": "coaching_mentoring",
+      "level": 3,
+      "priority": "must"
+    },
+    {
+      "skill": "roadmap_estimation",
+      "level": 3,
+      "priority": "must"
+    },
+    {
+      "skill": "stakeholder_communication",
+      "level": 4,
+      "priority": "must"
+    },
+    {
+      "skill": "incident_management",
+      "level": 4,
+      "priority": "must"
+    },
+    {
+      "skill": "hiring_interviewing",
+      "level": 2,
+      "priority": "should"
+    },
+    {
+      "skill": "cost_optimization",
+      "level": 2,
+      "priority": "should"
+    },
+    {
+      "skill": "java",
+      "level": 3,
+      "priority": "should"
+    }
+  ],
+  "competency_matrix": {
+    "technical_leadership": 3,
+    "design_reviews": 3,
+    "coaching_mentoring": 3,
+    "roadmap_estimation": 3,
+    "stakeholder_communication": 4,
+    "incident_management": 4,
+    "hiring_interviewing": 2,
+    "cost_optimization": 2,
+    "java": 3
+  }
+}

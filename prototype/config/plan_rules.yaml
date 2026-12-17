@@ -1,0 +1,30 @@
+# Versioned scoring rules for plan generation (the "prompt" equivalent of this rules+retrieval engine).
+version: "rules-3.2"
+gap_source_weights:
+  jd_must: 1.0
+  jd_should: 0.6
+  interview_gap: 0.9
+  unsaid_expectation: 0.8
+  competency_matrix: 1.0
+  feedback_360: 0.7
+  stack_must: 1.0
+  stack_nice: 0.3
+severity_multiplier: {low: 0.8, medium: 1.0, high: 1.3}
+retrieval:
+  min_similarity: 0.12        # semantic fallback threshold for unmapped unsaid items
+  top_k: 3
+track_constraints:
+  onboarding:
+    horizon_target_weeks: 10
+    deadline_field: probation_checkpoint
+  promotion:
+    horizon_target_weeks: 12
+    deadline_field: promotion_panel_date
+    final_checkpoint: "Promotion panel readiness review (HUMAN DECISION ONLY - AI provides evidence pack)"
+  workstack_shift:
+    horizon_target_weeks: 6
+    deadline_field: poc_demo_date
+    compress_policy: "must_have_first; nice_to_have -> post-assignment backlog when infeasible"
+human_in_the_loop:
+  plan_status_on_create: "DRAFT_PENDING_MANAGER_APPROVAL"
+  never_auto: ["promotion decision", "probation failure", "performance rating"]

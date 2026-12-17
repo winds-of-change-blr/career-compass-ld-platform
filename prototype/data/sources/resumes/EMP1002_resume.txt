@@ -1,0 +1,6 @@
+ROHAN MEHTA - Senior Software Engineer, Nimbus Fintech (internal profile export)
+7 years of experience in Java and Spring Boot payment systems.
+- Led the UPI refunds service rewrite (Java, Spring, Postgres); on-call primary for payments-core; handled 14 Sev1 incidents.
+- Informally mentoring two junior engineers; participated in interview panel for SDE-1 hiring.
+- Contributed to two design reviews; authored one RFC on idempotency keys.
+- Git, SQL, Kubernetes deployments.

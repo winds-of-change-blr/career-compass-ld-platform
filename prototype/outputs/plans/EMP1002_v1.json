@@ -1,0 +1,731 @@
+{
+  "pid": "P-e8d80d7ad0",
+  "employee_id": "EMP1002",
+  "display_name": "Rohan Mehta",
+  "track": "promotion",
+  "role": "Senior Software Engineer",
+  "target_role": "Engineering Lead",
+  "assignment_id": null,
+  "deadline": "2027-03-22",
+  "status": "DRAFT_PENDING_MANAGER_APPROVAL",
+  "gap_analysis": [
+    {
+      "skill": "coaching_mentoring",
+      "current": 2,
+      "target": 3,
+      "weight": 1.05,
+      "sources": [
+        {
+          "source": "feedback_360",
+          "severity": "high",
+          "why": "360:peer: Takes over hard tickets himself instead of delegating"
+        },
+        {
+          "source": "competency_matrix",
+          "severity": "medium",
+          "why": "JD-EL v4 competency matrix L3"
+        }
+      ],
+      "priority": 1.05,
+      "must_have": true
+    },
+    {
+      "skill": "design_reviews",
+      "current": 2,
+      "target": 3,
+      "weight": 1.05,
+      "sources": [
+        {
+          "source": "feedback_360",
+          "severity": "medium",
+          "why": "360:direct_report_informal: Rarely writes RFCs; decisions stay in his head"
+        },
+        {
+          "source": "competency_matrix",
+          "severity": "medium",
+          "why": "JD-EL v4 competency matrix L3"
+        }
+      ],
+      "priority": 1.05,
+      "must_have": true
+    },
+    {
+      "skill": "stakeholder_communication",
+      "current": 3,
+      "target": 4,
+      "weight": 1.05,
+      "sources": [
+        {
+          "source": "feedback_360",
+          "severity": "medium",
+          "why": "360:product_manager: Needs to explain trade-offs to product in business terms"
+        },
+        {
+          "source": "competency_matrix",
+          "severity": "medium",
+          "why": "JD-EL v4 competency matrix L4"
+        }
+      ],
+      "priority": 1.05,
+      "must_have": true
+    },
+    {
+      "skill": "roadmap_estimation",
+      "current": 2,
+      "target": 3,
+      "weight": 1.05,
+      "sources": [
+        {
+          "source": "feedback_360",
+          "severity": "medium",
+          "why": "360:product_manager: Estimates slip on multi-team work"
+        },
+        {
+          "source": "competency_matrix",
+          "severity": "medium",
+          "why": "JD-EL v4 competency matrix L3"
+        }
+      ],
+      "priority": 1.05,
+      "must_have": true
+    },
+    {
+      "skill": "incident_management",
+      "current": 3,
+      "target": 4,
+      "weight": 1.05,
+      "sources": [
+        {
+          "source": "competency_matrix",
+          "severity": "medium",
+          "why": "JD-EL v4 competency matrix L4"
+        },
+        {
+          "source": "adhoc_doc",
+          "severity": "low",
+          "why": "mentioned in adhoc/meeting_notes_payments_leads_sync.md"
+        }
+      ],
+      "priority": 1.05,
+      "must_have": true
+    },
+    {
+      "skill": "technical_leadership",
+      "current": 2,
+      "target": 3,
+      "weight": 1.0,
+      "sources": [
+        {
+          "source": "competency_matrix",
+          "severity": "medium",
+          "why": "JD-EL v4 competency matrix L3"
+        }
+      ],
+      "priority": 1.0,
+      "must_have": true
+    },
+    {
+      "skill": "hiring_interviewing",
+      "current": 1,
+      "target": 2,
+      "weight": 1.0,
+      "sources": [
+        {
+          "source": "competency_matrix",
+          "severity": "medium",
+          "why": "JD-EL v4 competency matrix L2"
+        }
+      ],
+      "priority": 1.0,
+      "must_have": true
+    },
+    {
+      "skill": "cost_optimization",
+      "current": 1,
+      "target": 2,
+      "weight": 1.0,
+      "sources": [
+        {
+          "source": "competency_matrix",
+          "severity": "medium",
+          "why": "JD-EL v4 competency matrix L2"
+        }
+      ],
+      "priority": 1.0,
+      "must_have": true
+    }
+  ],
+  "items": [
+    {
+      "seq": 1,
+      "module_id": "M-LD-350",
+      "title": "Incident commander certification",
+      "hours": 4,
+      "prerequisites": [
+        "M-OPS-150"
+      ],
+      "skills": {
+        "incident_management": 4
+      },
+      "closes_gaps": [
+        "incident_management"
+      ],
+      "must_have": true,
+      "priority": 1.05,
+      "rationale": [
+        "JD-EL v4 competency matrix L4",
+        "mentioned in adhoc/meeting_notes_payments_leads_sync.md"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [
+        {
+          "doc": "adhoc/meeting_notes_payments_leads_sync.md#2",
+          "score": 0.1866
+        }
+      ],
+      "evaluation": {
+        "task": "Act as incident commander in a game-day drill",
+        "task_type": "shadow_and_reverse_shadow",
+        "rubric": "RB-SHADOW v1",
+        "criteria": [
+          {
+            "criterion": "Follows runbook steps",
+            "weight": 0.4,
+            "evidence": "shift log"
+          },
+          {
+            "criterion": "Correct escalation decisions",
+            "weight": 0.3,
+            "evidence": "reviewer observation"
+          },
+          {
+            "criterion": "Handoff note quality",
+            "weight": 0.3,
+            "evidence": "handoff note"
+          }
+        ],
+        "scale": "1-4",
+        "pass_threshold_pct": 75,
+        "reviewer_role": "sme",
+        "reviewer": "Arjun Das (SRE Lead)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-18",
+      "allocation": {
+        "2026-12-14": 0.8,
+        "2026-12-15": 0.8,
+        "2026-12-16": 0.8,
+        "2026-12-17": 0.8,
+        "2026-12-18": 0.8
+      },
+      "checkpoint_date": "2026-12-22",
+      "study_slot": "core hours 15:00-17:00"
+    },
+    {
+      "seq": 2,
+      "module_id": "M-LD-370",
+      "title": "Executive stakeholder management",
+      "hours": 4,
+      "prerequisites": [
+        "M-BEH-130"
+      ],
+      "skills": {
+        "stakeholder_communication": 4
+      },
+      "closes_gaps": [
+        "stakeholder_communication"
+      ],
+      "must_have": true,
+      "priority": 1.05,
+      "rationale": [
+        "360:product_manager: Needs to explain trade-offs to product in business terms",
+        "JD-EL v4 competency matrix L4"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Write and present a trade-off memo to product leadership",
+        "task_type": "written_artifact",
+        "rubric": "RB-WRITTEN v2",
+        "criteria": [
+          {
+            "criterion": "Clarity & structure",
+            "weight": 0.35,
+            "evidence": "artifact"
+          },
+          {
+            "criterion": "Accuracy",
+            "weight": 0.35,
+            "evidence": "artifact vs source data"
+          },
+          {
+            "criterion": "Audience fit",
+            "weight": 0.3,
+            "evidence": "stakeholder acceptance"
+          }
+        ],
+        "scale": "1-4",
+        "pass_threshold_pct": 70,
+        "reviewer_role": "mentor",
+        "reviewer": "Anil Varghese (Principal Engineer, assigned mentor)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-28",
+      "allocation": {
+        "2026-12-21": 0.8,
+        "2026-12-22": 0.8,
+        "2026-12-23": 0.8,
+        "2026-12-24": 0.8,
+        "2026-12-28": 0.8
+      },
+      "checkpoint_date": "2026-12-30",
+      "study_slot": "core hours 15:00-17:00"
+    },
+    {
+      "seq": 3,
+      "module_id": "M-LD-301",
+      "title": "Technical leadership foundations",
+      "hours": 6,
+      "prerequisites": [],
+      "skills": {
+        "technical_leadership": 3
+      },
+      "closes_gaps": [
+        "technical_leadership"
+      ],
+      "must_have": true,
+      "priority": 1.0,
+      "rationale": [
+        "JD-EL v4 competency matrix L3"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Lead one sprint's technical planning observed by mentor",
+        "task_type": "observed_leadership_practice",
+        "rubric": "RB-LEAD v1",
+        "criteria": [
+          {
+            "criterion": "Outcome achieved",
+            "weight": 0.35,
+            "evidence": "artifact / decision record"
+          },
+          {
+            "criterion": "Process & facilitation",
+            "weight": 0.35,
+            "evidence": "mentor observation"
+          },
+          {
+            "criterion": "Stakeholder / team feedback",
+            "weight": 0.3,
+            "evidence": "pulse survey"
+          }
+        ],
+        "scale": "1-4",
+        "pass_threshold_pct": 75,
+        "reviewer_role": "mentor",
+        "reviewer": "Anil Varghese (Principal Engineer, assigned mentor)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2026-12-29",
+      "end_date": "2027-01-08",
+      "allocation": {
+        "2026-12-29": 0.8,
+        "2026-12-30": 0.8,
+        "2026-12-31": 0.8,
+        "2027-01-04": 0.8,
+        "2027-01-05": 0.8,
+        "2027-01-06": 0.8,
+        "2027-01-07": 0.8,
+        "2027-01-08": 0.4
+      },
+      "checkpoint_date": "2027-01-12",
+      "study_slot": "core hours 15:00-17:00"
+    },
+    {
+      "seq": 4,
+      "module_id": "M-LD-330",
+      "title": "Structured hiring interviews (panel certification)",
+      "hours": 4,
+      "prerequisites": [],
+      "skills": {
+        "hiring_interviewing": 2
+      },
+      "closes_gaps": [
+        "hiring_interviewing"
+      ],
+      "must_have": true,
+      "priority": 1.0,
+      "rationale": [
+        "JD-EL v4 competency matrix L2"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [
+        {
+          "doc": "adhoc/meeting_notes_payments_leads_sync.md#3",
+          "score": 0.211
+        }
+      ],
+      "evaluation": {
+        "task": "Shadow 2 + reverse-shadow 1 panel with calibrated scorecard",
+        "task_type": "shadow_and_reverse_shadow",
+        "rubric": "RB-SHADOW v1",
+        "criteria": [
+          {
+            "criterion": "Follows runbook steps",
+            "weight": 0.4,
+            "evidence": "shift log"
+          },
+          {
+            "criterion": "Correct escalation decisions",
+            "weight": 0.3,
+            "evidence": "reviewer observation"
+          },
+          {
+            "criterion": "Handoff note quality",
+            "weight": 0.3,
+            "evidence": "handoff note"
+          }
+        ],
+        "scale": "1-4",
+        "pass_threshold_pct": 75,
+        "reviewer_role": "sme",
+        "reviewer": "Sunita Rao (Director, Engineering)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-18",
+      "allocation": {
+        "2027-01-08": 0.4,
+        "2027-01-11": 0.8,
+        "2027-01-12": 0.8,
+        "2027-01-13": 0.8,
+        "2027-01-15": 0.8,
+        "2027-01-18": 0.4
+      },
+      "checkpoint_date": "2027-01-20",
+      "study_slot": "core hours 15:00-17:00"
+    },
+    {
+      "seq": 5,
+      "module_id": "M-LD-310",
+      "title": "Running design reviews & writing RFCs",
+      "hours": 5,
+      "prerequisites": [
+        "M-LD-301"
+      ],
+      "skills": {
+        "design_reviews": 3
+      },
+      "closes_gaps": [
+        "design_reviews"
+      ],
+      "must_have": true,
+      "priority": 1.05,
+      "rationale": [
+        "360:direct_report_informal: Rarely writes RFCs; decisions stay in his head",
+        "JD-EL v4 competency matrix L3"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Author an RFC and facilitate its design review end-to-end",
+        "task_type": "observed_leadership_practice",
+        "rubric": "RB-LEAD v1",
+        "criteria": [
+          {
+            "criterion": "Outcome achieved",
+            "weight": 0.35,
+            "evidence": "artifact / decision record"
+          },
+          {
+            "criterion": "Process & facilitation",
+            "weight": 0.35,
+            "evidence": "mentor observation"
+          },
+          {
+            "criterion": "Stakeholder / team feedback",
+            "weight": 0.3,
+            "evidence": "pulse survey"
+          }
+        ],
+        "scale": "1-4",
+        "pass_threshold_pct": 75,
+        "reviewer_role": "mentor",
+        "reviewer": "Anil Varghese (Principal Engineer, assigned mentor)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2027-01-19",
+      "end_date": "2027-02-01",
+      "allocation": {
+        "2027-01-19": 0.4,
+        "2027-01-20": 0.4,
+        "2027-01-21": 0.4,
+        "2027-01-22": 0.4,
+        "2027-01-25": 0.8,
+        "2027-01-27": 0.8,
+        "2027-01-28": 0.8,
+        "2027-01-29": 0.8,
+        "2027-02-01": 0.2
+      },
+      "checkpoint_date": "2027-02-03",
+      "study_slot": "core hours 15:00-17:00"
+    },
+    {
+      "seq": 6,
+      "module_id": "M-LD-320",
+      "title": "Coaching, mentoring & delegation",
+      "hours": 5,
+      "prerequisites": [
+        "M-LD-301"
+      ],
+      "skills": {
+        "coaching_mentoring": 3
+      },
+      "closes_gaps": [
+        "coaching_mentoring"
+      ],
+      "must_have": true,
+      "priority": 1.05,
+      "rationale": [
+        "360:peer: Takes over hard tickets himself instead of delegating",
+        "JD-EL v4 competency matrix L3"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Delegate 3 hard tickets with coaching plans; reports rate support >=4/5",
+        "task_type": "observed_leadership_practice",
+        "rubric": "RB-LEAD v1",
+        "criteria": [
+          {
+            "criterion": "Outcome achieved",
+            "weight": 0.35,
+            "evidence": "artifact / decision record"
+          },
+          {
+            "criterion": "Process & facilitation",
+            "weight": 0.35,
+            "evidence": "mentor observation"
+          },
+          {
+            "criterion": "Stakeholder / team feedback",
+            "weight": 0.3,
+            "evidence": "pulse survey"
+          }
+        ],
+        "scale": "1-4",
+        "pass_threshold_pct": 75,
+        "reviewer_role": "mentor",
+        "reviewer": "Anil Varghese (Principal Engineer, assigned mentor)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2027-02-01",
+      "end_date": "2027-02-09",
+      "allocation": {
+        "2027-02-01": 0.6,
+        "2027-02-02": 0.8,
+        "2027-02-03": 0.8,
+        "2027-02-04": 0.8,
+        "2027-02-05": 0.8,
+        "2027-02-08": 0.8,
+        "2027-02-09": 0.4
+      },
+      "checkpoint_date": "2027-02-11",
+      "study_slot": "core hours 15:00-17:00"
+    },
+    {
+      "seq": 7,
+      "module_id": "M-LD-340",
+      "title": "Roadmapping & estimation",
+      "hours": 5,
+      "prerequisites": [
+        "M-LD-301"
+      ],
+      "skills": {
+        "roadmap_estimation": 3
+      },
+      "closes_gaps": [
+        "roadmap_estimation"
+      ],
+      "must_have": true,
+      "priority": 1.05,
+      "rationale": [
+        "360:product_manager: Estimates slip on multi-team work",
+        "JD-EL v4 competency matrix L3"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Produce a 2-quarter roadmap with confidence-ranged estimates reviewed by PM",
+        "task_type": "observed_leadership_practice",
+        "rubric": "RB-LEAD v1",
+        "criteria": [
+          {
+            "criterion": "Outcome achieved",
+            "weight": 0.35,
+            "evidence": "artifact / decision record"
+          },
+          {
+            "criterion": "Process & facilitation",
+            "weight": 0.35,
+            "evidence": "mentor observation"
+          },
+          {
+            "criterion": "Stakeholder / team feedback",
+            "weight": 0.3,
+            "evidence": "pulse survey"
+          }
+        ],
+        "scale": "1-4",
+        "pass_threshold_pct": 75,
+        "reviewer_role": "mentor",
+        "reviewer": "Anil Varghese (Principal Engineer, assigned mentor)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2027-02-09",
+      "end_date": "2027-02-17",
+      "allocation": {
+        "2027-02-09": 0.4,
+        "2027-02-10": 0.8,
+        "2027-02-11": 0.8,
+        "2027-02-12": 0.8,
+        "2027-02-15": 0.8,
+        "2027-02-16": 0.8,
+        "2027-02-17": 0.6
+      },
+      "checkpoint_date": "2027-02-19",
+      "study_slot": "core hours 15:00-17:00"
+    },
+    {
+      "seq": 8,
+      "module_id": "M-LD-360",
+      "title": "Cloud cost (FinOps) for leads",
+      "hours": 4,
+      "prerequisites": [],
+      "skills": {
+        "cost_optimization": 2
+      },
+      "closes_gaps": [
+        "cost_optimization"
+      ],
+      "must_have": true,
+      "priority": 1.0,
+      "rationale": [
+        "JD-EL v4 competency matrix L2"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Write a cost-saving proposal memo for one service (baseline, levers, projected saving) and defend it to the SRE lead",
+        "task_type": "written_artifact",
+        "rubric": "RB-WRITTEN v2",
+        "criteria": [
+          {
+            "criterion": "Clarity & structure",
+            "weight": 0.35,
+            "evidence": "artifact"
+          },
+          {
+            "criterion": "Accuracy",
+            "weight": 0.35,
+            "evidence": "artifact vs source data"
+          },
+          {
+            "criterion": "Audience fit",
+            "weight": 0.3,
+            "evidence": "stakeholder acceptance"
+          }
+        ],
+        "scale": "1-4",
+        "pass_threshold_pct": 70,
+        "reviewer_role": "sme",
+        "reviewer": "Arjun Das (SRE Lead)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2027-02-17",
+      "end_date": "2027-03-01",
+      "allocation": {
+        "2027-02-17": 0.2,
+        "2027-02-18": 0.8,
+        "2027-02-19": 0.8,
+        "2027-02-22": 0.4,
+        "2027-02-23": 0.4,
+        "2027-02-24": 0.4,
+        "2027-02-25": 0.4,
+        "2027-02-26": 0.4,
+        "2027-03-01": 0.2
+      },
+      "checkpoint_date": "2027-03-03",
+      "study_slot": "core hours 15:00-17:00"
+    }
+  ],
+  "final_checkpoint": "Promotion panel readiness review (HUMAN DECISION ONLY - AI provides evidence pack)",
+  "rules_version": "rules-3.2",
+  "features_used": {
+    "fitment_gap.appraisal_strength": 0.8,
+    "fitment_gap.improvement_severity": 0.75,
+    "fitment_gap.jd_skill_coverage": 0.688,
+    "fitment_gap.promotion_readiness_gap": 0.2963,
+    "fitment_gap.skill_gap_index": 0.2975,
+    "schedule_capacity.high_load_weeks_8w": 1,
+    "schedule_capacity.rotational_shift": false,
+    "schedule_capacity.weekly_available_hours_4w": 3.6
+  },
+  "advisory_readiness": {
+    "readiness_probability": 0.384,
+    "contributions": {
+      "appraisal_strength": 0.363,
+      "promotion_readiness_gap": 0.542,
+      "improvement_severity": -0.818,
+      "jd_skill_coverage": -0.069
+    },
+    "visibility": "promotion_committee only (RBAC)",
+    "decision": "HUMAN - committee decides; score is evidence only"
+  },
+  "backlog": [],
+  "projected_completion": "2027-03-03",
+  "deadline_risk": false,
+  "total_hours": 37,
+  "prerequisites_preserved": true,
+  "evaluation_policy": "pass-first: a module starts only after every prerequisite has passed its checkpoint",
+  "lineage": {
+    "dataset": {
+      "raw_sources": "a0a809840ef6a6a8",
+      "silver_tables": "0b991e068ec1a1fb"
+    },
+    "feature_set_version": "fr-2.1.0+code.a6196fd2+reg.90fd0a58",
+    "run_id": "20261216T190900-5cc6",
+    "rules": "rules-3.2",
+    "inputs": [
+      "M-LD-301",
+      "M-LD-310",
+      "M-LD-320",
+      "M-LD-330",
+      "M-LD-340",
+      "M-LD-350",
+      "M-LD-360",
+      "M-LD-370"
+    ]
+  },
+  "plan_id": "PLAN-EMP1002",
+  "version": 1
+}

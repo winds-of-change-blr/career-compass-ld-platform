@@ -1,0 +1,44 @@
+# Pipeline runtime configuration (versioned with the code).
+pipeline_version: "1.3.0"
+run_date: "2026-12-14"          # deterministic "today" for reproducible demo runs
+timezone: "Asia/Kolkata"
+
+ingestion:
+  max_retries: 3
+  backoff_seconds: [0.2, 0.4, 0.8]
+  # Simulated transient connector failures (to prove retry handling). source -> failures before success
+  simulate_transient_failures: {hrms_leave_feed: 1}
+
+quality_gates:
+  experience_mismatch_years: 3          # |declared - resume-derived| above this = contradiction (hard)
+  feedback_conflict_spread: 3           # rating spread (1-5 scale) on the same skill across panelists = conflict (hard)
+  allowed_jd_status: [active]
+  superseded_jd_policy: reconcile_to_active   # soft: warn + reconcile + log diff
+  superseded_rubric_policy: auto_upgrade      # soft
+  require_consent_purpose: learning_and_development
+
+scheduling:
+  default_weekly_learning_hours: {onboarding: 6, promotion: 4, workstack_shift: 10}  # PoC ramp-up is the primary job for 6 weeks
+  workdays: [0, 1, 2, 3, 4]            # Mon-Fri
+  min_block_hours: 0.2
+  eval_checkpoint_offset_workdays: 2   # default: checkpoint = module end + N available working days
+  eval_offset_by_task_type:             # how long the reviewer needs, per assessment type
+    knowledge_check: 0                  # LMS auto-graded, same day
+    hands_on_lab: 1                     # SME reviews the PR / test run next working day
+    written_artifact: 2
+    shadow_and_reverse_shadow: 2
+    observed_leadership_practice: 2
+    poc_demo: 2
+  holidays: ["2026-12-25", "2027-01-01", "2027-01-14", "2027-01-26", "2027-03-14"]
+  shift_policy: "realign_not_reduce"   # rotational shifts move study slots; they never reduce the budget
+  leave_policy: "prorate_capacity_only" # leave reduces capacity for those days only; never a readiness input
+
+sla:
+  schedule_update_latency_ms_p95: 2000
+  plan_generation_latency_ms: 5000
+
+drift:
+  psi_warn: 0.10
+  psi_retrain: 0.25
+  jd_skill_jaccard_change_warn: 0.20
+  slippage_events_per_plan_warn: 2

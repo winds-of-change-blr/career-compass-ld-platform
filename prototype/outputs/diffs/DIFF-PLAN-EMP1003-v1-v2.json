@@ -1,0 +1,162 @@
+{
+  "diff_id": "DIFF-PLAN-EMP1003-v1-v2",
+  "event": {
+    "event_id": "EVT-9003",
+    "employee_id": "EMP1003",
+    "event_type": "poc_deadline_shift",
+    "new_demo_date": "2027-01-19",
+    "reason": "Customer steering committee moved earlier",
+    "emitted_at": "2026-12-21T11:00:00+05:30",
+    "source": "poc_tracker"
+  },
+  "modules": [
+    {
+      "module_id": "M-GA-405",
+      "change": "FROZEN_COMPLETED",
+      "status": "COMPLETED",
+      "old_start": "2026-12-14",
+      "new_start": "2026-12-14",
+      "old_end": "2026-12-15",
+      "new_end": "2026-12-15",
+      "old_checkpoint": "2026-12-15",
+      "new_checkpoint": "2026-12-15",
+      "checkpoint_shift_days": 0
+    },
+    {
+      "module_id": "M-GA-401",
+      "change": "FROZEN_AWAITING_EVALUATION",
+      "status": "AWAITING_EVALUATION",
+      "old_start": "2026-12-16",
+      "new_start": "2026-12-16",
+      "old_end": "2026-12-18",
+      "new_end": "2026-12-18",
+      "old_checkpoint": "2026-12-21",
+      "new_checkpoint": "2026-12-21",
+      "checkpoint_shift_days": 0
+    },
+    {
+      "module_id": "M-GA-410",
+      "change": "UNCHANGED",
+      "status": "SCHEDULED",
+      "old_start": "2026-12-22",
+      "new_start": "2026-12-22",
+      "old_end": "2026-12-23",
+      "new_end": "2026-12-23",
+      "old_checkpoint": "2026-12-24",
+      "new_checkpoint": "2026-12-24",
+      "checkpoint_shift_days": 0
+    },
+    {
+      "module_id": "M-GA-415",
+      "change": "UNCHANGED",
+      "status": "SCHEDULED",
+      "old_start": "2026-12-28",
+      "new_start": "2026-12-28",
+      "old_end": "2026-12-29",
+      "new_end": "2026-12-29",
+      "old_checkpoint": "2026-12-30",
+      "new_checkpoint": "2026-12-30",
+      "checkpoint_shift_days": 0
+    },
+    {
+      "module_id": "M-GA-420",
+      "change": "UNCHANGED",
+      "status": "SCHEDULED",
+      "old_start": "2026-12-29",
+      "new_start": "2026-12-29",
+      "old_end": "2026-12-31",
+      "new_end": "2026-12-31",
+      "old_checkpoint": "2027-01-04",
+      "new_checkpoint": "2027-01-04",
+      "checkpoint_shift_days": 0
+    },
+    {
+      "module_id": "M-GA-445",
+      "change": "UNCHANGED",
+      "status": "SCHEDULED",
+      "old_start": "2026-12-31",
+      "new_start": "2026-12-31",
+      "old_end": "2027-01-04",
+      "new_end": "2027-01-04",
+      "old_checkpoint": "2027-01-05",
+      "new_checkpoint": "2027-01-05",
+      "checkpoint_shift_days": 0
+    },
+    {
+      "module_id": "M-GA-425",
+      "change": "UNCHANGED",
+      "status": "SCHEDULED",
+      "old_start": "2027-01-05",
+      "new_start": "2027-01-05",
+      "old_end": "2027-01-06",
+      "new_end": "2027-01-06",
+      "old_checkpoint": "2027-01-07",
+      "new_checkpoint": "2027-01-07",
+      "checkpoint_shift_days": 0
+    },
+    {
+      "module_id": "M-GA-430",
+      "change": "UNCHANGED",
+      "status": "SCHEDULED",
+      "old_start": "2027-01-08",
+      "new_start": "2027-01-08",
+      "old_end": "2027-01-12",
+      "new_end": "2027-01-12",
+      "old_checkpoint": "2027-01-13",
+      "new_checkpoint": "2027-01-13",
+      "checkpoint_shift_days": 0
+    },
+    {
+      "module_id": "M-GA-440",
+      "change": "UNCHANGED",
+      "status": "SCHEDULED",
+      "old_start": "2027-01-15",
+      "new_start": "2027-01-15",
+      "old_end": "2027-01-18",
+      "new_end": "2027-01-18",
+      "old_checkpoint": "2027-01-19",
+      "new_checkpoint": "2027-01-19",
+      "checkpoint_shift_days": 0
+    },
+    {
+      "module_id": "M-GA-450",
+      "change": "UNCHANGED",
+      "status": "SCHEDULED",
+      "old_start": "2027-01-19",
+      "new_start": "2027-01-19",
+      "old_end": "2027-01-20",
+      "new_end": "2027-01-20",
+      "old_checkpoint": "2027-01-21",
+      "new_checkpoint": "2027-01-21",
+      "checkpoint_shift_days": 0
+    },
+    {
+      "module_id": "M-GA-460",
+      "change": "MOVED_TO_BACKLOG",
+      "old_checkpoint": "2027-01-25"
+    }
+  ],
+  "old_completion": "2027-01-25",
+  "new_completion": "2027-01-21",
+  "old_deadline": "2027-01-29",
+  "new_deadline": "2027-01-19",
+  "deadline_risk_before": false,
+  "deadline_risk_after": true,
+  "prerequisites_preserved": true,
+  "latency_ms": 5.59,
+  "escalation": {
+    "to": "reporting manager + PoC lead",
+    "must_have_hours": 31,
+    "current_weekly_hours": 10.0,
+    "recommended_weekly_hours": 12,
+    "options": [
+      "raise the study budget to 12 h/week from 2026-12-21 until the demo (simulated: meets the deadline)",
+      "pair-program the RAG lab with the PoC lead (counts as evaluated practice)",
+      "negotiate demo scope: demo the RAG chain from a notebook and move the FastAPI wrapper after the demo"
+    ],
+    "decision": "HUMAN - manager chooses an option; system re-plans on the resulting event"
+  },
+  "backlog": [
+    "M-GA-460"
+  ]
+}

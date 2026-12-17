@@ -1,0 +1,24 @@
+{
+  "certificate_id": "ER-6C5D4835C2",
+  "employee_pid": "P-e8d80d7ad0",
+  "requested_by": "data_principal",
+  "legal_basis": "DPDP Act 2023 s.12 (right to erasure)",
+  "executed_at": "2026-12-16T19:09:02+05:30",
+  "locations_holding_subject_before": 38,
+  "deleted": {
+    "bronze_envelopes_deleted": 4,
+    "bronze_envelopes_redacted": 4,
+    "ledger_entries_forgotten": 8,
+    "silver_rows_deleted": 134,
+    "dossier_quarantine_vault_files_deleted": 2,
+    "olap_rows_deleted": 141,
+    "oltp_rows_deleted": 31,
+    "output_files_deleted": 6,
+    "output_files_redacted": 5,
+    "dead_letter_files_deleted": 0
+  },
+  "verification_scan_residual_locations": [],
+  "verified": true,
+  "retained": "audit trail (outputs/logs, OLTP access_audit) - pseudonym only, kept to evidence compliance; source systems (HRMS/ATS) are erased by their owners on the same ticket",
+  "mode": "sandbox copy (worked example); production erases in place"
+}

@@ -1,0 +1,35 @@
+{
+  "jd_id": "JD-BE2",
+  "version": 1,
+  "status": "active",
+  "effective_from": "2024-01-01",
+  "title": "Backend Engineer II",
+  "summary": "Build Java/Spring Boot microservices on Oracle and Kubernetes for the claims platform.",
+  "requirements": [
+    {
+      "skill": "java",
+      "level": 3,
+      "priority": "must"
+    },
+    {
+      "skill": "oracle",
+      "level": 3,
+      "priority": "must"
+    },
+    {
+      "skill": "sql",
+      "level": 3,
+      "priority": "must"
+    },
+    {
+      "skill": "kubernetes",
+      "level": 2,
+      "priority": "should"
+    },
+    {
+      "skill": "git",
+      "level": 2,
+      "priority": "should"
+    }
+  ]
+}

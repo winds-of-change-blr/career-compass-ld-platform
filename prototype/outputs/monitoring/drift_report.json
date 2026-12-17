@@ -1,0 +1,70 @@
+{
+  "feature_psi": {
+    "jd_skill_coverage": {
+      "psi": 0.1835,
+      "status": "WARN"
+    },
+    "appraisal_strength": {
+      "psi": 0.0068,
+      "status": "OK"
+    },
+    "promotion_readiness_gap": {
+      "psi": 0.0034,
+      "status": "OK"
+    },
+    "improvement_severity": {
+      "psi": 0.0036,
+      "status": "OK"
+    }
+  },
+  "triggers": [
+    {
+      "type": "data_drift",
+      "feature": "jd_skill_coverage",
+      "psi": 0.1835,
+      "action": "open review ticket"
+    },
+    {
+      "type": "concept_drift",
+      "what": "JD-DE2 changed",
+      "change": 0.455,
+      "action": "re-run gap analysis for all DE2 incumbents/new hires; review catalogue mapping"
+    },
+    {
+      "type": "schedule_drift",
+      "plan": "PLAN-EMP1003",
+      "action": "lower default weekly budget for this team / L&D review"
+    }
+  ],
+  "label_rate": {
+    "baseline": 0.412,
+    "current": 0.427
+  },
+  "jd_concept_drift": {
+    "JD-DE2 v2->v3 skill-set change": 0.455,
+    "added": [
+      "data_modeling",
+      "dbt",
+      "git",
+      "stakeholder_communication"
+    ],
+    "removed": [
+      "informatica"
+    ]
+  },
+  "unmapped_unsaid_items": 1,
+  "schedule_slippage": {
+    "PLAN-EMP1001": {
+      "events": 1,
+      "completion_slip_days": "12"
+    },
+    "PLAN-EMP1002": {
+      "events": 1,
+      "completion_slip_days": "8"
+    },
+    "PLAN-EMP1003": {
+      "events": 2,
+      "completion_slip_days": "-6"
+    }
+  }
+}

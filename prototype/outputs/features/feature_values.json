@@ -1,0 +1,49 @@
+{
+  "feature_set_version": "fr-2.1.0+code.a6196fd2+reg.90fd0a58",
+  "entities": {
+    "P-af35140533": {
+      "employee_id": "EMP1001",
+      "as_of": "2026-12-14",
+      "features": {
+        "fitment_gap.jd_skill_coverage": 0.7583,
+        "fitment_gap.skill_gap_index": 0.26,
+        "fitment_gap.interview_strength": 0.85,
+        "fitment_gap.improvement_severity": 0.6667,
+        "fitment_gap.unsaid_responsibility_delta": 0.5,
+        "schedule_capacity.weekly_available_hours_4w": 4.8,
+        "schedule_capacity.high_load_weeks_8w": 1,
+        "schedule_capacity.rotational_shift": false
+      },
+      "skew_check": "PASS (offline == online)"
+    },
+    "P-e8d80d7ad0": {
+      "employee_id": "EMP1002",
+      "as_of": "2026-12-01",
+      "features": {
+        "fitment_gap.jd_skill_coverage": 0.688,
+        "fitment_gap.skill_gap_index": 0.2975,
+        "fitment_gap.improvement_severity": 0.75,
+        "fitment_gap.appraisal_strength": 0.8,
+        "fitment_gap.promotion_readiness_gap": 0.2963,
+        "schedule_capacity.weekly_available_hours_4w": 3.6,
+        "schedule_capacity.high_load_weeks_8w": 1,
+        "schedule_capacity.rotational_shift": false
+      },
+      "skew_check": "PASS (offline == online)"
+    },
+    "P-8f3b9eb8aa": {
+      "employee_id": "EMP1003",
+      "as_of": "2026-12-14",
+      "features": {
+        "fitment_gap.jd_skill_coverage": 0.1019,
+        "fitment_gap.skill_gap_index": 0.8981,
+        "fitment_gap.stack_delta": 1.0,
+        "fitment_gap.ramp_up_urgency": 0.6667,
+        "schedule_capacity.weekly_available_hours_4w": 9.0,
+        "schedule_capacity.high_load_weeks_8w": 1,
+        "schedule_capacity.rotational_shift": true
+      },
+      "skew_check": "PASS (offline == online)"
+    }
+  }
+}

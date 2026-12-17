@@ -1,0 +1,14 @@
+{
+  "employee_pid": "P-9b0fbcde71",
+  "status": "PROVISIONAL - excluded from metrics, feature store and model training",
+  "modules": [
+    "M-ENG-105",
+    "M-DOM-120",
+    "M-OPS-150"
+  ],
+  "blocked_until": "data-steward ticket DQ-C558DD54 resolved",
+  "reasons": [
+    "G01_mandatory_fields",
+    "G08_dpdp_consent_purpose"
+  ]
+}

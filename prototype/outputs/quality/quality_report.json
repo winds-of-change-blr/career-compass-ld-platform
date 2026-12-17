@@ -1,0 +1,773 @@
+{
+  "records": 10,
+  "passed": 3,
+  "quarantined": 7,
+  "gate_matrix": {
+    "EMP1001": {
+      "G01_mandatory_fields": "PASS",
+      "G02_schema_types": "PASS",
+      "G03_required_documents": "PASS",
+      "G04_jd_version": "SOFT",
+      "G05_experience_consistency": "PASS",
+      "G06_feedback_conflict": "PASS",
+      "G07_schedule_feed_present": "PASS",
+      "G08_dpdp_consent_purpose": "PASS",
+      "G09_date_sanity": "PASS",
+      "G10b_no_residual_pii": "PASS",
+      "G10_pii_minimised_at_landing": "SOFT",
+      "G11_provenance_complete": "PASS"
+    },
+    "EMP1002": {
+      "G01_mandatory_fields": "PASS",
+      "G02_schema_types": "PASS",
+      "G03_required_documents": "PASS",
+      "G04_jd_version": "PASS",
+      "G04b_target_jd_competency_matrix": "PASS",
+      "G05_experience_consistency": "PASS",
+      "G07_schedule_feed_present": "PASS",
+      "G08_dpdp_consent_purpose": "PASS",
+      "G09_date_sanity": "PASS",
+      "G10b_no_residual_pii": "PASS",
+      "G10_pii_minimised_at_landing": "PASS",
+      "G11_provenance_complete": "PASS"
+    },
+    "EMP1003": {
+      "G01_mandatory_fields": "PASS",
+      "G02_schema_types": "PASS",
+      "G03_required_documents": "PASS",
+      "G04_jd_version": "PASS",
+      "G05_experience_consistency": "PASS",
+      "G07_schedule_feed_present": "PASS",
+      "G08_dpdp_consent_purpose": "PASS",
+      "G09_date_sanity": "PASS",
+      "G10b_no_residual_pii": "PASS",
+      "G10_pii_minimised_at_landing": "PASS",
+      "G11_provenance_complete": "PASS"
+    },
+    "EMP1004": {
+      "G01_mandatory_fields": "HARD",
+      "G02_schema_types": "PASS",
+      "G03_required_documents": "PASS",
+      "G04_jd_version": "HARD",
+      "G05_experience_consistency": "HARD",
+      "G06_feedback_conflict": "HARD",
+      "G06b_feedback_jd_reference": "SOFT",
+      "G07_schedule_feed_present": "HARD",
+      "G08_dpdp_consent_purpose": "PASS",
+      "G09_date_sanity": "PASS",
+      "G10b_no_residual_pii": "PASS",
+      "G10_pii_minimised_at_landing": "SOFT",
+      "G11_provenance_complete": "PASS"
+    },
+    "EMP1005": {
+      "G01_mandatory_fields": "HARD",
+      "G02_schema_types": "PASS",
+      "G03_required_documents": "PASS",
+      "G04_jd_version": "PASS",
+      "G05_experience_consistency": "PASS",
+      "G06_feedback_conflict": "PASS",
+      "G07_schedule_feed_present": "PASS",
+      "G08_dpdp_consent_purpose": "HARD",
+      "G09_date_sanity": "PASS",
+      "G10b_no_residual_pii": "PASS",
+      "G10_pii_minimised_at_landing": "PASS",
+      "G11_provenance_complete": "PASS"
+    },
+    "EMP1006": {
+      "G01_mandatory_fields": "PASS",
+      "G02_schema_types": "PASS",
+      "G03_required_documents": "PASS",
+      "G04_jd_version": "PASS",
+      "G05_experience_consistency": "PASS",
+      "G06_feedback_conflict": "PASS",
+      "G07_schedule_feed_present": "PASS",
+      "G08_dpdp_consent_purpose": "PASS",
+      "G09_date_sanity": "HARD",
+      "G10b_no_residual_pii": "PASS",
+      "G10_pii_minimised_at_landing": "PASS",
+      "G11_provenance_complete": "PASS"
+    },
+    "EMP1007": {
+      "G01_mandatory_fields": "PASS",
+      "G02_schema_types": "HARD",
+      "G03_required_documents": "PASS",
+      "G04_jd_version": "PASS",
+      "G06_feedback_conflict": "PASS",
+      "G07_schedule_feed_present": "PASS",
+      "G08_dpdp_consent_purpose": "PASS",
+      "G09_date_sanity": "PASS",
+      "G10b_no_residual_pii": "PASS",
+      "G10_pii_minimised_at_landing": "PASS",
+      "G11_provenance_complete": "PASS"
+    },
+    "EMP1008": {
+      "G01_mandatory_fields": "PASS",
+      "G02_schema_types": "PASS",
+      "G03_required_documents": "PASS",
+      "G04_jd_version": "HARD",
+      "G05_experience_consistency": "PASS",
+      "G06_feedback_conflict": "PASS",
+      "G07_schedule_feed_present": "PASS",
+      "G08_dpdp_consent_purpose": "PASS",
+      "G09_date_sanity": "PASS",
+      "G10b_no_residual_pii": "PASS",
+      "G10_pii_minimised_at_landing": "PASS",
+      "G11_provenance_complete": "PASS"
+    },
+    "EMP1009": {
+      "G01_mandatory_fields": "PASS",
+      "G02_schema_types": "PASS",
+      "G03_required_documents": "HARD",
+      "G04_jd_version": "PASS",
+      "G04b_target_jd_competency_matrix": "PASS",
+      "G05_experience_consistency": "PASS",
+      "G07_schedule_feed_present": "PASS",
+      "G08_dpdp_consent_purpose": "PASS",
+      "G09_date_sanity": "PASS",
+      "G10b_no_residual_pii": "PASS",
+      "G10_pii_minimised_at_landing": "PASS",
+      "G11_provenance_complete": "PASS"
+    },
+    "EMP1010": {
+      "G01_mandatory_fields": "PASS",
+      "G02_schema_types": "HARD",
+      "G03_required_documents": "PASS",
+      "G04_jd_version": "PASS",
+      "G05_experience_consistency": "PASS",
+      "G06_feedback_conflict": "PASS",
+      "G07_schedule_feed_present": "PASS",
+      "G08_dpdp_consent_purpose": "PASS",
+      "G09_date_sanity": "PASS",
+      "G10b_no_residual_pii": "PASS",
+      "G10_pii_minimised_at_landing": "PASS",
+      "G11_provenance_complete": "PASS"
+    }
+  },
+  "status": {
+    "EMP1001": "PASS_WITH_WARNINGS",
+    "EMP1002": "PASS",
+    "EMP1003": "PASS",
+    "EMP1004": "QUARANTINED",
+    "EMP1005": "QUARANTINED",
+    "EMP1006": "QUARANTINED",
+    "EMP1007": "QUARANTINED",
+    "EMP1008": "QUARANTINED",
+    "EMP1009": "QUARANTINED",
+    "EMP1010": "QUARANTINED"
+  },
+  "catalog": {
+    "invalid_modules": [],
+    "rubric_upgrades": [
+      {
+        "module": "M-DE-230",
+        "rubric": "RB-LAB",
+        "from": 1,
+        "to": 2
+      }
+    ],
+    "prereq_cycles": []
+  },
+  "tickets": [
+    {
+      "ticket_id": "DQ-472711A7",
+      "employee_pid": "P-fbbe4900d8",
+      "reasons": [
+        "G01_mandatory_fields",
+        "G04_jd_version",
+        "G05_experience_consistency",
+        "G06_feedback_conflict",
+        "G07_schedule_feed_present"
+      ],
+      "failed_gates": [
+        {
+          "gate": "G01_mandatory_fields",
+          "passed": false,
+          "severity": "HARD",
+          "detail": "missing=['jd_version']",
+          "remediation": null
+        },
+        {
+          "gate": "G04_jd_version",
+          "passed": false,
+          "severity": "HARD",
+          "detail": "jd_version missing for JD-DE2 - cannot resolve requirements",
+          "remediation": null
+        },
+        {
+          "gate": "G05_experience_consistency",
+          "passed": false,
+          "severity": "HARD",
+          "detail": "declared=2 resume_derived=9.0 diff=7.0",
+          "remediation": null
+        },
+        {
+          "gate": "G06_feedback_conflict",
+          "passed": false,
+          "severity": "HARD",
+          "detail": "conflicts={'spark': [5, 1, 1]} polar_recommendations=True",
+          "remediation": null
+        },
+        {
+          "gate": "G06b_feedback_jd_reference",
+          "passed": false,
+          "severity": "SOFT",
+          "detail": "interview scorecard has no JD version reference",
+          "remediation": null
+        },
+        {
+          "gate": "G07_schedule_feed_present",
+          "passed": false,
+          "severity": "HARD",
+          "detail": "no HRMS shift/roster record - capacity cannot be computed",
+          "remediation": null
+        },
+        {
+          "gate": "G10_pii_minimised_at_landing",
+          "passed": false,
+          "severity": "SOFT",
+          "detail": "7 PII entities masked before Bronze; 3 over-collected/sensitive dropped",
+          "remediation": {
+            "findings": [
+              {
+                "type": "AADHAAR",
+                "action": "dropped_irreversibly"
+              },
+              {
+                "type": "PAN",
+                "action": "dropped_irreversibly"
+              },
+              {
+                "type": "DOB",
+                "action": "dropped_irreversibly"
+              },
+              {
+                "type": "PHONE",
+                "action": "tokenised",
+                "token": "[PHONE_b55ac6]"
+              },
+              {
+                "type": "ADDRESS",
+                "action": "tokenised",
+                "token": "[ADDRESS_c9bc21]"
+              },
+              {
+                "type": "EMAIL",
+                "action": "tokenised",
+                "token": "[EMAIL_71f621]"
+              },
+              {
+                "type": "PHONE",
+                "action": "tokenised",
+                "token": "[PHONE_b55ac6]"
+              }
+            ],
+            "dpdp_overcollection_alert": true
+          }
+        }
+      ],
+      "assigned_to": "data_steward (HR Ops)",
+      "sla_hours": 48,
+      "opened_at": "2026-12-16T19:09:01+05:30",
+      "fallback": {
+        "route": "provisional_generic_starter_pack",
+        "modules": [
+          "M-ENG-105",
+          "M-DOM-120",
+          "M-OPS-150"
+        ],
+        "status": "PROVISIONAL - excluded from metrics, feature store and model training",
+        "steward_ticket": true
+      },
+      "provenance": {
+        "profile": {
+          "bronze_id": "BRZ-d0fe471cb368",
+          "source_system": "HRMS employee master (Darwinbox export)",
+          "source_uri": "hrms/employee_master.json",
+          "content_hash": "d0fe471cb368f48701f66492165cd7b1657adfc8f3ac94f1afcc807318ec4fca",
+          "ingested_at": "2026-12-16T19:09:00+05:30"
+        },
+        "interview": {
+          "bronze_id": "BRZ-54065148222b",
+          "source_system": "ATS interview scorecards",
+          "source_uri": "interview_feedback/EMP1004.json",
+          "content_hash": "54065148222b1d037ae9b1cf758a7afdac2c2b8c9672543b8fd4e24e96c64fbd",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "resume": {
+          "bronze_id": "BRZ-934ea0c069ae",
+          "source_system": "ATS resume store",
+          "source_uri": "resumes/EMP1004_resume.txt",
+          "content_hash": "934ea0c069ae1a32f21cd6b31f06ddc6b21c756327d9a300507cfe2c0720bd5d",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_leave": {
+          "bronze_id": "BRZ-48260f6460fa",
+          "source_system": "HRMS leave feed",
+          "source_uri": "hrms/leave_feed.csv",
+          "content_hash": "48260f6460fa34db64161f22424a57ccd395a516a46de6986a47b6ec3a5f7cf3",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_shift": {
+          "bronze_id": "BRZ-99f3d674323b",
+          "source_system": "HRMS shift roster",
+          "source_uri": "hrms/shift_roster.csv",
+          "content_hash": "99f3d674323b1819d4cc385d48fc1ef922bb61441207f8bb99cfbbd3649f50d4",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_calendar": {
+          "bronze_id": "BRZ-0c96f9011ecd",
+          "source_system": "Team calendars / Jira release calendar",
+          "source_uri": "calendars/work_calendar.csv",
+          "content_hash": "0c96f9011ecd7f25f467062f63cf6fe48c94d3b8609bb5791cbde614f400647a",
+          "ingested_at": "2026-12-16T19:09:00+05:30"
+        }
+      }
+    },
+    {
+      "ticket_id": "DQ-C558DD54",
+      "employee_pid": "P-9b0fbcde71",
+      "reasons": [
+        "G01_mandatory_fields",
+        "G08_dpdp_consent_purpose"
+      ],
+      "failed_gates": [
+        {
+          "gate": "G01_mandatory_fields",
+          "passed": false,
+          "severity": "HARD",
+          "detail": "missing=['consent']",
+          "remediation": null
+        },
+        {
+          "gate": "G08_dpdp_consent_purpose",
+          "passed": false,
+          "severity": "HARD",
+          "detail": "purpose=None notice=None",
+          "remediation": null
+        }
+      ],
+      "assigned_to": "data_steward (HR Ops)",
+      "sla_hours": 48,
+      "opened_at": "2026-12-16T19:09:01+05:30",
+      "fallback": {
+        "route": "provisional_generic_starter_pack",
+        "modules": [
+          "M-ENG-105",
+          "M-DOM-120",
+          "M-OPS-150"
+        ],
+        "status": "PROVISIONAL - excluded from metrics, feature store and model training",
+        "steward_ticket": true
+      },
+      "provenance": {
+        "profile": {
+          "bronze_id": "BRZ-d0fe471cb368",
+          "source_system": "HRMS employee master (Darwinbox export)",
+          "source_uri": "hrms/employee_master.json",
+          "content_hash": "d0fe471cb368f48701f66492165cd7b1657adfc8f3ac94f1afcc807318ec4fca",
+          "ingested_at": "2026-12-16T19:09:00+05:30"
+        },
+        "interview": {
+          "bronze_id": "BRZ-02ab073f8a7a",
+          "source_system": "ATS interview scorecards",
+          "source_uri": "interview_feedback/EMP1005.json",
+          "content_hash": "02ab073f8a7a112c943faa88a07b4c41cb7574022a464bba22a70e869edad64b",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "resume": {
+          "bronze_id": "BRZ-c43db80e22e8",
+          "source_system": "ATS resume store",
+          "source_uri": "resumes/EMP1005_resume.txt",
+          "content_hash": "c43db80e22e81af7b68d8e4cff8cd3cb0051f92e1434bdd3dcbbc298cf0483a7",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_leave": {
+          "bronze_id": "BRZ-48260f6460fa",
+          "source_system": "HRMS leave feed",
+          "source_uri": "hrms/leave_feed.csv",
+          "content_hash": "48260f6460fa34db64161f22424a57ccd395a516a46de6986a47b6ec3a5f7cf3",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_shift": {
+          "bronze_id": "BRZ-99f3d674323b",
+          "source_system": "HRMS shift roster",
+          "source_uri": "hrms/shift_roster.csv",
+          "content_hash": "99f3d674323b1819d4cc385d48fc1ef922bb61441207f8bb99cfbbd3649f50d4",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_calendar": {
+          "bronze_id": "BRZ-0c96f9011ecd",
+          "source_system": "Team calendars / Jira release calendar",
+          "source_uri": "calendars/work_calendar.csv",
+          "content_hash": "0c96f9011ecd7f25f467062f63cf6fe48c94d3b8609bb5791cbde614f400647a",
+          "ingested_at": "2026-12-16T19:09:00+05:30"
+        }
+      }
+    },
+    {
+      "ticket_id": "DQ-8C137BBD",
+      "employee_pid": "P-0309532fa5",
+      "reasons": [
+        "G09_date_sanity"
+      ],
+      "failed_gates": [
+        {
+          "gate": "G09_date_sanity",
+          "passed": false,
+          "severity": "HARD",
+          "detail": "date_of_joining=2027-02-01 run_date=2026-12-14",
+          "remediation": null
+        }
+      ],
+      "assigned_to": "data_steward (HR Ops)",
+      "sla_hours": 48,
+      "opened_at": "2026-12-16T19:09:01+05:30",
+      "fallback": {
+        "route": "provisional_generic_starter_pack",
+        "modules": [
+          "M-ENG-105",
+          "M-DOM-120",
+          "M-OPS-150"
+        ],
+        "status": "PROVISIONAL - excluded from metrics, feature store and model training",
+        "steward_ticket": true
+      },
+      "provenance": {
+        "profile": {
+          "bronze_id": "BRZ-d0fe471cb368",
+          "source_system": "HRMS employee master (Darwinbox export)",
+          "source_uri": "hrms/employee_master.json",
+          "content_hash": "d0fe471cb368f48701f66492165cd7b1657adfc8f3ac94f1afcc807318ec4fca",
+          "ingested_at": "2026-12-16T19:09:00+05:30"
+        },
+        "interview": {
+          "bronze_id": "BRZ-a6b6b7ca641f",
+          "source_system": "ATS interview scorecards",
+          "source_uri": "interview_feedback/EMP1006.json",
+          "content_hash": "a6b6b7ca641f7013f0de92f656502f22014d6adeca30b7609cdda8057e340d78",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "resume": {
+          "bronze_id": "BRZ-74c0cb50d500",
+          "source_system": "ATS resume store",
+          "source_uri": "resumes/EMP1006_resume.txt",
+          "content_hash": "74c0cb50d500a186c800b263ec34620608890e1492ab712d1ae54a2d3c9c69ee",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_leave": {
+          "bronze_id": "BRZ-48260f6460fa",
+          "source_system": "HRMS leave feed",
+          "source_uri": "hrms/leave_feed.csv",
+          "content_hash": "48260f6460fa34db64161f22424a57ccd395a516a46de6986a47b6ec3a5f7cf3",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_shift": {
+          "bronze_id": "BRZ-99f3d674323b",
+          "source_system": "HRMS shift roster",
+          "source_uri": "hrms/shift_roster.csv",
+          "content_hash": "99f3d674323b1819d4cc385d48fc1ef922bb61441207f8bb99cfbbd3649f50d4",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_calendar": {
+          "bronze_id": "BRZ-0c96f9011ecd",
+          "source_system": "Team calendars / Jira release calendar",
+          "source_uri": "calendars/work_calendar.csv",
+          "content_hash": "0c96f9011ecd7f25f467062f63cf6fe48c94d3b8609bb5791cbde614f400647a",
+          "ingested_at": "2026-12-16T19:09:00+05:30"
+        }
+      }
+    },
+    {
+      "ticket_id": "DQ-1B8E2AB4",
+      "employee_pid": "P-f34a127c10",
+      "reasons": [
+        "G02_schema_types"
+      ],
+      "failed_gates": [
+        {
+          "gate": "G02_schema_types",
+          "passed": false,
+          "severity": "HARD",
+          "detail": "type_errors=['years_experience_declared']",
+          "remediation": null
+        }
+      ],
+      "assigned_to": "data_steward (HR Ops)",
+      "sla_hours": 48,
+      "opened_at": "2026-12-16T19:09:01+05:30",
+      "fallback": {
+        "route": "provisional_generic_starter_pack",
+        "modules": [
+          "M-ENG-105",
+          "M-DOM-120",
+          "M-OPS-150"
+        ],
+        "status": "PROVISIONAL - excluded from metrics, feature store and model training",
+        "steward_ticket": true
+      },
+      "provenance": {
+        "profile": {
+          "bronze_id": "BRZ-d0fe471cb368",
+          "source_system": "HRMS employee master (Darwinbox export)",
+          "source_uri": "hrms/employee_master.json",
+          "content_hash": "d0fe471cb368f48701f66492165cd7b1657adfc8f3ac94f1afcc807318ec4fca",
+          "ingested_at": "2026-12-16T19:09:00+05:30"
+        },
+        "interview": {
+          "bronze_id": "BRZ-a98a354ad28e",
+          "source_system": "ATS interview scorecards",
+          "source_uri": "interview_feedback/EMP1007.json",
+          "content_hash": "a98a354ad28e1e083fc811ca11ff34d2c3c03d456d794fb13e7ec8e3c177b760",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "resume": {
+          "bronze_id": "BRZ-c2608b7385a7",
+          "source_system": "ATS resume store",
+          "source_uri": "resumes/EMP1007_resume.txt",
+          "content_hash": "c2608b7385a7af61f76d49dab23a67b244d10768258976de9c1bd85e84f512c1",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_leave": {
+          "bronze_id": "BRZ-48260f6460fa",
+          "source_system": "HRMS leave feed",
+          "source_uri": "hrms/leave_feed.csv",
+          "content_hash": "48260f6460fa34db64161f22424a57ccd395a516a46de6986a47b6ec3a5f7cf3",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_shift": {
+          "bronze_id": "BRZ-99f3d674323b",
+          "source_system": "HRMS shift roster",
+          "source_uri": "hrms/shift_roster.csv",
+          "content_hash": "99f3d674323b1819d4cc385d48fc1ef922bb61441207f8bb99cfbbd3649f50d4",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_calendar": {
+          "bronze_id": "BRZ-0c96f9011ecd",
+          "source_system": "Team calendars / Jira release calendar",
+          "source_uri": "calendars/work_calendar.csv",
+          "content_hash": "0c96f9011ecd7f25f467062f63cf6fe48c94d3b8609bb5791cbde614f400647a",
+          "ingested_at": "2026-12-16T19:09:00+05:30"
+        }
+      }
+    },
+    {
+      "ticket_id": "DQ-F89DCA2D",
+      "employee_pid": "P-bf26f3b893",
+      "reasons": [
+        "G04_jd_version"
+      ],
+      "failed_gates": [
+        {
+          "gate": "G04_jd_version",
+          "passed": false,
+          "severity": "HARD",
+          "detail": "unknown JD ('JD-DE2', 1)",
+          "remediation": null
+        }
+      ],
+      "assigned_to": "data_steward (HR Ops)",
+      "sla_hours": 48,
+      "opened_at": "2026-12-16T19:09:01+05:30",
+      "fallback": {
+        "route": "provisional_generic_starter_pack",
+        "modules": [
+          "M-ENG-105",
+          "M-DOM-120",
+          "M-OPS-150"
+        ],
+        "status": "PROVISIONAL - excluded from metrics, feature store and model training",
+        "steward_ticket": true
+      },
+      "provenance": {
+        "profile": {
+          "bronze_id": "BRZ-d0fe471cb368",
+          "source_system": "HRMS employee master (Darwinbox export)",
+          "source_uri": "hrms/employee_master.json",
+          "content_hash": "d0fe471cb368f48701f66492165cd7b1657adfc8f3ac94f1afcc807318ec4fca",
+          "ingested_at": "2026-12-16T19:09:00+05:30"
+        },
+        "interview": {
+          "bronze_id": "BRZ-38618fe47689",
+          "source_system": "ATS interview scorecards",
+          "source_uri": "interview_feedback/EMP1008.json",
+          "content_hash": "38618fe47689073bb46bebdded545f05542ea430a44f87d795dbd1ccdbe736e8",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "resume": {
+          "bronze_id": "BRZ-ddbb41ec24c7",
+          "source_system": "ATS resume store",
+          "source_uri": "resumes/EMP1008_resume.txt",
+          "content_hash": "ddbb41ec24c7ff93db26e956582fd920302431293dd47f1ff00b1fbd4bbfdc85",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_leave": {
+          "bronze_id": "BRZ-48260f6460fa",
+          "source_system": "HRMS leave feed",
+          "source_uri": "hrms/leave_feed.csv",
+          "content_hash": "48260f6460fa34db64161f22424a57ccd395a516a46de6986a47b6ec3a5f7cf3",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_shift": {
+          "bronze_id": "BRZ-99f3d674323b",
+          "source_system": "HRMS shift roster",
+          "source_uri": "hrms/shift_roster.csv",
+          "content_hash": "99f3d674323b1819d4cc385d48fc1ef922bb61441207f8bb99cfbbd3649f50d4",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_calendar": {
+          "bronze_id": "BRZ-0c96f9011ecd",
+          "source_system": "Team calendars / Jira release calendar",
+          "source_uri": "calendars/work_calendar.csv",
+          "content_hash": "0c96f9011ecd7f25f467062f63cf6fe48c94d3b8609bb5791cbde614f400647a",
+          "ingested_at": "2026-12-16T19:09:00+05:30"
+        }
+      }
+    },
+    {
+      "ticket_id": "DQ-FF1C320A",
+      "employee_pid": "P-cef7c534d7",
+      "reasons": [
+        "G03_required_documents"
+      ],
+      "failed_gates": [
+        {
+          "gate": "G03_required_documents",
+          "passed": false,
+          "severity": "HARD",
+          "detail": "missing_docs=['feedback_360']",
+          "remediation": null
+        }
+      ],
+      "assigned_to": "data_steward (HR Ops)",
+      "sla_hours": 48,
+      "opened_at": "2026-12-16T19:09:01+05:30",
+      "fallback": {
+        "route": "provisional_generic_starter_pack",
+        "modules": [
+          "M-ENG-105",
+          "M-DOM-120",
+          "M-OPS-150"
+        ],
+        "status": "PROVISIONAL - excluded from metrics, feature store and model training",
+        "steward_ticket": true
+      },
+      "provenance": {
+        "profile": {
+          "bronze_id": "BRZ-d0fe471cb368",
+          "source_system": "HRMS employee master (Darwinbox export)",
+          "source_uri": "hrms/employee_master.json",
+          "content_hash": "d0fe471cb368f48701f66492165cd7b1657adfc8f3ac94f1afcc807318ec4fca",
+          "ingested_at": "2026-12-16T19:09:00+05:30"
+        },
+        "appraisals": {
+          "bronze_id": "BRZ-bd8db87086b0",
+          "source_system": "Performance management system",
+          "source_uri": "appraisals/EMP1009.json",
+          "content_hash": "bd8db87086b00ff051210a5093b95c4f37a5b3304e5b2168ecb1a475aa3a828d",
+          "ingested_at": "2026-12-16T19:09:00+05:30"
+        },
+        "resume": {
+          "bronze_id": "BRZ-0115c1fa11eb",
+          "source_system": "ATS resume store",
+          "source_uri": "resumes/EMP1009_resume.txt",
+          "content_hash": "0115c1fa11ebde750acd3016cc21481f7bcb59469510beb3b7ba90fd9375775c",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_leave": {
+          "bronze_id": "BRZ-48260f6460fa",
+          "source_system": "HRMS leave feed",
+          "source_uri": "hrms/leave_feed.csv",
+          "content_hash": "48260f6460fa34db64161f22424a57ccd395a516a46de6986a47b6ec3a5f7cf3",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_shift": {
+          "bronze_id": "BRZ-99f3d674323b",
+          "source_system": "HRMS shift roster",
+          "source_uri": "hrms/shift_roster.csv",
+          "content_hash": "99f3d674323b1819d4cc385d48fc1ef922bb61441207f8bb99cfbbd3649f50d4",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_calendar": {
+          "bronze_id": "BRZ-0c96f9011ecd",
+          "source_system": "Team calendars / Jira release calendar",
+          "source_uri": "calendars/work_calendar.csv",
+          "content_hash": "0c96f9011ecd7f25f467062f63cf6fe48c94d3b8609bb5791cbde614f400647a",
+          "ingested_at": "2026-12-16T19:09:00+05:30"
+        }
+      }
+    },
+    {
+      "ticket_id": "DQ-79AC6FB6",
+      "employee_pid": "P-785a061984",
+      "reasons": [
+        "G02_schema_types"
+      ],
+      "failed_gates": [
+        {
+          "gate": "G02_schema_types",
+          "passed": false,
+          "severity": "HARD",
+          "detail": "type_errors=['track']",
+          "remediation": null
+        }
+      ],
+      "assigned_to": "data_steward (HR Ops)",
+      "sla_hours": 48,
+      "opened_at": "2026-12-16T19:09:01+05:30",
+      "fallback": {
+        "route": "provisional_generic_starter_pack",
+        "modules": [
+          "M-ENG-105",
+          "M-DOM-120",
+          "M-OPS-150"
+        ],
+        "status": "PROVISIONAL - excluded from metrics, feature store and model training",
+        "steward_ticket": true
+      },
+      "provenance": {
+        "profile": {
+          "bronze_id": "BRZ-d0fe471cb368",
+          "source_system": "HRMS employee master (Darwinbox export)",
+          "source_uri": "hrms/employee_master.json",
+          "content_hash": "d0fe471cb368f48701f66492165cd7b1657adfc8f3ac94f1afcc807318ec4fca",
+          "ingested_at": "2026-12-16T19:09:00+05:30"
+        },
+        "interview": {
+          "bronze_id": "BRZ-afe84bc1c0b4",
+          "source_system": "ATS interview scorecards",
+          "source_uri": "interview_feedback/EMP1010.json",
+          "content_hash": "afe84bc1c0b45bd5da7fc61e47e76c4aef79aa48b1c343b46e4ce79f7923045d",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "resume": {
+          "bronze_id": "BRZ-a6b5413513da",
+          "source_system": "ATS resume store",
+          "source_uri": "resumes/EMP1010_resume.txt",
+          "content_hash": "a6b5413513da1048e48db49daa88e4217a3e49c46021767016148c947cba07bc",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_leave": {
+          "bronze_id": "BRZ-48260f6460fa",
+          "source_system": "HRMS leave feed",
+          "source_uri": "hrms/leave_feed.csv",
+          "content_hash": "48260f6460fa34db64161f22424a57ccd395a516a46de6986a47b6ec3a5f7cf3",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_shift": {
+          "bronze_id": "BRZ-99f3d674323b",
+          "source_system": "HRMS shift roster",
+          "source_uri": "hrms/shift_roster.csv",
+          "content_hash": "99f3d674323b1819d4cc385d48fc1ef922bb61441207f8bb99cfbbd3649f50d4",
+          "ingested_at": "2026-12-16T19:09:01+05:30"
+        },
+        "schedule_calendar": {
+          "bronze_id": "BRZ-0c96f9011ecd",
+          "source_system": "Team calendars / Jira release calendar",
+          "source_uri": "calendars/work_calendar.csv",
+          "content_hash": "0c96f9011ecd7f25f467062f63cf6fe48c94d3b8609bb5791cbde614f400647a",
+          "ingested_at": "2026-12-16T19:09:00+05:30"
+        }
+      }
+    }
+  ]
+}

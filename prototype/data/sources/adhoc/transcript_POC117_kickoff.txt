@@ -1,0 +1,5 @@
+[00:00] Rahul (manager): Priya moves to POC-117 from Monday; her L2 support rota continues on the night weeks.
+[02:10] Meera (PoC lead): Customer wants grounded answers with citations; groundedness above 0.8 on our eval set.
+[03:45] Customer: No customer PII can leave our Azure tenant. Redact before the prompt.
+[05:20] Meera: We will use Azure AI Search hybrid vector index and GPT-4o. FastAPI for the service.
+[07:02] Rahul: Year-end change freeze from 29 Dec to 31 Dec, plan around it. Call me on 98470 55555 if blocked.

@@ -1,0 +1,46 @@
+{
+  "jd_id": "JD-DE2",
+  "version": 2,
+  "status": "superseded",
+  "effective_from": "2025-04-01",
+  "superseded_on": "2026-09-15",
+  "title": "Data Engineer II",
+  "summary": "Build and operate batch data pipelines on AWS and Spark; maintain Informatica jobs; write SQL for analytics.",
+  "requirements": [
+    {
+      "skill": "python",
+      "level": 3,
+      "priority": "must"
+    },
+    {
+      "skill": "sql",
+      "level": 3,
+      "priority": "must"
+    },
+    {
+      "skill": "spark",
+      "level": 2,
+      "priority": "must"
+    },
+    {
+      "skill": "airflow",
+      "level": 2,
+      "priority": "should"
+    },
+    {
+      "skill": "informatica",
+      "level": 2,
+      "priority": "should"
+    },
+    {
+      "skill": "data_quality",
+      "level": 2,
+      "priority": "should"
+    },
+    {
+      "skill": "aws",
+      "level": 2,
+      "priority": "should"
+    }
+  ]
+}

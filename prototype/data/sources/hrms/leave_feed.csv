@@ -1,0 +1,4 @@
+employee_id,leave_type,start,end,status,recorded_at
+EMP1002,parental,2025-10-01,2025-12-31,approved,2025-09-10
+EMP1001,casual,2026-12-31,2026-12-31,approved,2026-12-08
+EMP1003,earned,2027-01-01,2027-01-02,approved,2026-12-01

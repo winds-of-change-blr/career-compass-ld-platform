@@ -1,0 +1,29 @@
+{
+  "employee_id": "EMP1010",
+  "jd_ref": {
+    "jd_id": "JD-DE2",
+    "version": 3
+  },
+  "event_time": "2026-11-15T15:00:00+05:30",
+  "panel": [
+    {
+      "panelist": "P-17",
+      "round": "technical",
+      "recommendation": "hire",
+      "positives": [
+        {
+          "skill": "sql",
+          "rating": 4,
+          "note": "Rahul: solid SQL"
+        }
+      ],
+      "improvements": [
+        {
+          "skill": "airflow",
+          "severity": "medium",
+          "note": "limited orchestration"
+        }
+      ]
+    }
+  ]
+}

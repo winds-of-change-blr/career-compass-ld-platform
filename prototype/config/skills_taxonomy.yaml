@@ -1,0 +1,37 @@
+# Canonical skill taxonomy (version-controlled). Aliases are matched case-insensitively
+# as whole words in resumes, feedback, notes, JDs and briefs.
+version: "tax-2026.11"
+levels: {0: none, 1: aware, 2: working, 3: proficient, 4: expert}
+skills:
+  python:            {family: engineering, aliases: [python, pandas, pyspark]}
+  sql:               {family: engineering, aliases: [sql, postgres, postgresql, t-sql, query tuning]}
+  spark:             {family: data, aliases: [spark, pyspark, databricks]}
+  airflow:           {family: data, aliases: [airflow, dag, dags, orchestration]}
+  dbt:               {family: data, aliases: [dbt, data build tool]}
+  data_quality:      {family: data, aliases: [data quality, great expectations, data validation, dq checks]}
+  data_modeling:     {family: data, aliases: [data modeling, data modelling, dimensional model, star schema]}
+  informatica:       {family: legacy, aliases: [informatica, powercenter]}
+  aws:               {family: cloud, aliases: [aws, s3, glue, redshift]}
+  azure:             {family: cloud, aliases: [azure, azure cloud]}
+  azure_openai:      {family: genai, aliases: [azure openai, gpt-4o, openai]}
+  prompt_engineering: {family: genai, aliases: [prompt engineering, prompting, prompt design]}
+  embeddings_vector_search: {family: genai, aliases: [embeddings, vector search, vector database, vector db]}
+  azure_ai_search:   {family: genai, aliases: [azure ai search, cognitive search]}
+  rag:               {family: genai, aliases: [rag, retrieval augmented generation, retrieval-augmented]}
+  llm_evaluation:    {family: genai, aliases: [llm evaluation, eval harness, groundedness]}
+  responsible_ai:    {family: genai, aliases: [responsible ai, guardrails, pii redaction, content safety]}
+  java:              {family: engineering, aliases: [java, spring, spring boot]}
+  fastapi:           {family: engineering, aliases: [fastapi]}
+  oracle:            {family: engineering, aliases: [oracle, pl/sql]}
+  kubernetes:        {family: platform, aliases: [kubernetes, k8s, aks]}
+  git:               {family: engineering, aliases: [git, github, pull request]}
+  incident_management: {family: operations, aliases: [on-call, oncall, incident, incidents, sev1, runbook, pagerduty]}
+  stakeholder_communication: {family: behavioural, aliases: [stakeholder, stakeholders, business users, finance controllers, communication]}
+  finance_recon_domain: {family: domain, aliases: [reconciliation, recon, settlement, ledger]}
+  technical_leadership: {family: leadership, aliases: [technical leadership, tech lead, technical direction]}
+  design_reviews:    {family: leadership, aliases: [design review, design reviews, architecture review, rfc, rfcs]}
+  coaching_mentoring: {family: leadership, aliases: [mentoring, mentor, coaching, coach, delegation, delegate]}
+  hiring_interviewing: {family: leadership, aliases: [hiring, interviewing, interview panel]}
+  roadmap_estimation: {family: leadership, aliases: [roadmap, estimation, planning, prioritisation, prioritization]}
+  cost_optimization: {family: platform, aliases: [finops, cloud cost, cost optimisation, cost optimization]}
+  demo_storytelling: {family: behavioural, aliases: [demo, storytelling, showcase]}

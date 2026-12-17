@@ -1,0 +1,709 @@
+{
+  "pid": "P-af35140533",
+  "employee_id": "EMP1001",
+  "display_name": "Ananya Rao",
+  "track": "onboarding",
+  "role": "Data Engineer II",
+  "target_role": null,
+  "assignment_id": null,
+  "deadline": "2027-02-26",
+  "status": "UPDATED_AUTO_NOTIFIED",
+  "gap_analysis": [
+    {
+      "skill": "incident_management",
+      "current": 0,
+      "target": 3,
+      "weight": 1.2000000000000002,
+      "sources": [
+        {
+          "source": "unsaid_expectation",
+          "severity": "medium",
+          "why": "Week-1 #1: Ananya will take over the on-call handoff for the nightly settlement batch from the Pune t"
+        }
+      ],
+      "priority": 3.6,
+      "must_have": true
+    },
+    {
+      "skill": "finance_recon_domain",
+      "current": 0,
+      "target": 2,
+      "weight": 1.3500000000000003,
+      "sources": [
+        {
+          "source": "unsaid_expectation",
+          "severity": "medium",
+          "why": "Week-1 #1: Ananya will take over the on-call handoff for the nightly settlement batch from the Pune t"
+        },
+        {
+          "source": "unsaid_expectation",
+          "severity": "medium",
+          "why": "Week-1 #2: Two legacy Informatica PowerCenter recon jobs still run every night and someone has to res"
+        },
+        {
+          "source": "unsaid_expectation",
+          "severity": "medium",
+          "why": "Week-1 #3: Finance controllers expect a reconciliation summary in their inbox every Monday by 9:30 am"
+        }
+      ],
+      "priority": 2.7,
+      "must_have": true
+    },
+    {
+      "skill": "data_quality",
+      "current": 1,
+      "target": 3,
+      "weight": 1.2200000000000002,
+      "sources": [
+        {
+          "source": "jd_must",
+          "severity": "medium",
+          "why": "JD-DE2 v3 requires L3"
+        },
+        {
+          "source": "interview_gap",
+          "severity": "high",
+          "why": "interview: No systematic data quality testing experience"
+        }
+      ],
+      "priority": 2.44,
+      "must_have": true
+    },
+    {
+      "skill": "airflow",
+      "current": 1,
+      "target": 3,
+      "weight": 1.2000000000000002,
+      "sources": [
+        {
+          "source": "jd_must",
+          "severity": "medium",
+          "why": "JD-DE2 v3 requires L3"
+        },
+        {
+          "source": "interview_gap",
+          "severity": "medium",
+          "why": "interview: Has only used cron; orchestration concepts shaky"
+        },
+        {
+          "source": "unsaid_reinforces_jd",
+          "severity": "low",
+          "why": "Week-1 #4: The Airflow DAG naming convention is undocumented; ask Vikram before creating new DAGs."
+        },
+        {
+          "source": "adhoc_doc",
+          "severity": "low",
+          "why": "mentioned in adhoc/KT_settlement_batch_handoff.md"
+        }
+      ],
+      "priority": 2.4,
+      "must_have": true
+    },
+    {
+      "skill": "informatica",
+      "current": 0,
+      "target": 2,
+      "weight": 0.8,
+      "sources": [
+        {
+          "source": "unsaid_expectation",
+          "severity": "medium",
+          "why": "Week-1 #2: Two legacy Informatica PowerCenter recon jobs still run every night and someone has to res"
+        }
+      ],
+      "priority": 1.6,
+      "must_have": true
+    },
+    {
+      "skill": "dbt",
+      "current": 0,
+      "target": 2,
+      "weight": 0.6,
+      "sources": [
+        {
+          "source": "jd_should",
+          "severity": "medium",
+          "why": "JD-DE2 v3 requires L2"
+        }
+      ],
+      "priority": 1.2,
+      "must_have": true
+    }
+  ],
+  "items": [
+    {
+      "seq": 1,
+      "module_id": "M-OPS-150",
+      "title": "On-call & incident handling (Nimbus runbook)",
+      "hours": 3,
+      "prerequisites": [],
+      "skills": {
+        "incident_management": 3
+      },
+      "closes_gaps": [
+        "incident_management"
+      ],
+      "must_have": true,
+      "priority": 3.6,
+      "rationale": [
+        "Week-1 #1: Ananya will take over the on-call handoff for the nightly settlement batch from the Pune t"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [
+        {
+          "doc": "adhoc/KT_settlement_batch_handoff.md#0",
+          "score": 0.1617
+        },
+        {
+          "doc": "adhoc/KT_settlement_batch_handoff.md#2",
+          "score": 0.1345
+        }
+      ],
+      "evaluation": {
+        "task": "Shadow 2 on-call shifts then reverse-shadow 1 with a clean handoff note",
+        "task_type": "shadow_and_reverse_shadow",
+        "rubric": "RB-SHADOW v1",
+        "criteria": [
+          {
+            "criterion": "Follows runbook steps",
+            "weight": 0.4,
+            "evidence": "shift log"
+          },
+          {
+            "criterion": "Correct escalation decisions",
+            "weight": 0.3,
+            "evidence": "reviewer observation"
+          },
+          {
+            "criterion": "Handoff note quality",
+            "weight": 0.3,
+            "evidence": "handoff note"
+          }
+        ],
+        "scale": "1-4",
+        "pass_threshold_pct": 75,
+        "reviewer_role": "sme",
+        "reviewer": "Arjun Das (SRE Lead)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "COMPLETED",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-16",
+      "allocation": {
+        "2026-12-14": 1.2,
+        "2026-12-15": 1.2,
+        "2026-12-16": 0.6
+      },
+      "checkpoint_date": "2026-12-18",
+      "study_slot": "core hours 15:00-17:00",
+      "frozen": true
+    },
+    {
+      "seq": 2,
+      "module_id": "M-DOM-120",
+      "title": "Finance reconciliation & settlement domain basics",
+      "hours": 3,
+      "prerequisites": [],
+      "skills": {
+        "finance_recon_domain": 2
+      },
+      "closes_gaps": [
+        "finance_recon_domain"
+      ],
+      "must_have": true,
+      "priority": 2.7,
+      "rationale": [
+        "Week-1 #1: Ananya will take over the on-call handoff for the nightly settlement batch from the Pune t",
+        "Week-1 #2: Two legacy Informatica PowerCenter recon jobs still run every night and someone has to res",
+        "Week-1 #3: Finance controllers expect a reconciliation summary in their inbox every Monday by 9:30 am"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Pass a 20-question domain check (>=80%)",
+        "task_type": "knowledge_check",
+        "rubric": "RB-KC v1",
+        "criteria": [
+          {
+            "criterion": "Quiz score",
+            "weight": 1.0,
+            "evidence": "LMS quiz"
+          }
+        ],
+        "scale": "percent",
+        "pass_threshold_pct": 80,
+        "reviewer_role": "sme",
+        "reviewer": "Neha Kapoor (Finance Ops Lead)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "COMPLETED",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-18",
+      "allocation": {
+        "2026-12-16": 0.6,
+        "2026-12-17": 1.2,
+        "2026-12-18": 1.2
+      },
+      "checkpoint_date": "2026-12-18",
+      "study_slot": "core hours 15:00-17:00",
+      "frozen": true
+    },
+    {
+      "seq": 3,
+      "module_id": "M-DE-210",
+      "title": "Data quality testing with Great Expectations",
+      "hours": 5,
+      "prerequisites": [
+        "M-DE-110"
+      ],
+      "skills": {
+        "data_quality": 3
+      },
+      "closes_gaps": [
+        "data_quality"
+      ],
+      "must_have": true,
+      "priority": 2.44,
+      "rationale": [
+        "JD-DE2 v3 requires L3",
+        "interview: No systematic data quality testing experience"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Add an expectation suite (>=12 checks) gating the recon dataset; show a failing batch quarantined",
+        "task_type": "hands_on_lab",
+        "rubric": "RB-LAB v2",
+        "criteria": [
+          {
+            "criterion": "Functional correctness",
+            "weight": 0.4,
+            "evidence": "task output / test run"
+          },
+          {
+            "criterion": "Code quality & readability",
+            "weight": 0.2,
+            "evidence": "PR diff"
+          },
+          {
+            "criterion": "Testing & validation",
+            "weight": 0.2,
+            "evidence": "tests / checks added"
+          },
+          {
+            "criterion": "Explanation of design choices",
+            "weight": 0.2,
+            "evidence": "5-min walkthrough"
+          }
+        ],
+        "scale": "1-4 (1 not yet, 2 developing, 3 meets, 4 exceeds)",
+        "pass_threshold_pct": 70,
+        "reviewer_role": "sme",
+        "reviewer": "Vikram Iyer (Staff Data Engineer)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "IN_PROGRESS",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-28",
+      "allocation": {
+        "2026-12-21": 1.2,
+        "2026-12-22": 1.2,
+        "2026-12-23": 1.2,
+        "2026-12-24": 1.2,
+        "2026-12-28": 0.2
+      },
+      "checkpoint_date": "2026-12-29",
+      "study_slot": "core hours 15:00-17:00",
+      "frozen": true,
+      "hours_remaining": 0.2
+    },
+    {
+      "seq": 4,
+      "module_id": "M-DE-201",
+      "title": "Airflow fundamentals",
+      "hours": 5,
+      "prerequisites": [
+        "M-DE-110"
+      ],
+      "skills": {
+        "airflow": 2
+      },
+      "closes_gaps": [],
+      "must_have": true,
+      "priority": 2.41,
+      "rationale": [
+        "prerequisite of M-DE-202"
+      ],
+      "on_the_job_notes": [
+        "The Airflow DAG naming convention is undocumented; ask Vikram before creating new DAGs."
+      ],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Build a 4-task DAG with sensors and XCom",
+        "task_type": "hands_on_lab",
+        "rubric": "RB-LAB v2",
+        "criteria": [
+          {
+            "criterion": "Functional correctness",
+            "weight": 0.4,
+            "evidence": "task output / test run"
+          },
+          {
+            "criterion": "Code quality & readability",
+            "weight": 0.2,
+            "evidence": "PR diff"
+          },
+          {
+            "criterion": "Testing & validation",
+            "weight": 0.2,
+            "evidence": "tests / checks added"
+          },
+          {
+            "criterion": "Explanation of design choices",
+            "weight": 0.2,
+            "evidence": "5-min walkthrough"
+          }
+        ],
+        "scale": "1-4 (1 not yet, 2 developing, 3 meets, 4 exceeds)",
+        "pass_threshold_pct": 70,
+        "reviewer_role": "sme",
+        "reviewer": "Vikram Iyer (Staff Data Engineer)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2026-12-28",
+      "end_date": "2027-01-18",
+      "allocation": {
+        "2026-12-28": 1.0,
+        "2026-12-29": 0.6,
+        "2026-12-30": 0.6,
+        "2027-01-04": 0.3,
+        "2027-01-05": 0.3,
+        "2027-01-06": 0.3,
+        "2027-01-07": 0.3,
+        "2027-01-08": 0.3,
+        "2027-01-11": 0.3,
+        "2027-01-12": 0.3,
+        "2027-01-13": 0.3,
+        "2027-01-15": 0.3,
+        "2027-01-18": 0.1
+      },
+      "checkpoint_date": "2027-01-19",
+      "study_slot": "core hours 15:00-17:00"
+    },
+    {
+      "seq": 5,
+      "module_id": "M-LEG-160",
+      "title": "Legacy Informatica recon jobs: KT & reverse-shadow",
+      "hours": 4,
+      "prerequisites": [],
+      "skills": {
+        "informatica": 2
+      },
+      "closes_gaps": [
+        "informatica"
+      ],
+      "must_have": true,
+      "priority": 1.6,
+      "rationale": [
+        "Week-1 #2: Two legacy Informatica PowerCenter recon jobs still run every night and someone has to res"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [
+        {
+          "doc": "adhoc/KT_settlement_batch_handoff.md#3",
+          "score": 0.2541
+        }
+      ],
+      "evaluation": {
+        "task": "Restart a late-file recon workflow in the lower environment unaided",
+        "task_type": "shadow_and_reverse_shadow",
+        "rubric": "RB-SHADOW v1",
+        "criteria": [
+          {
+            "criterion": "Follows runbook steps",
+            "weight": 0.4,
+            "evidence": "shift log"
+          },
+          {
+            "criterion": "Correct escalation decisions",
+            "weight": 0.3,
+            "evidence": "reviewer observation"
+          },
+          {
+            "criterion": "Handoff note quality",
+            "weight": 0.3,
+            "evidence": "handoff note"
+          }
+        ],
+        "scale": "1-4",
+        "pass_threshold_pct": 75,
+        "reviewer_role": "sme",
+        "reviewer": "Joseph Mathew (ETL SME)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2027-01-18",
+      "end_date": "2027-01-21",
+      "allocation": {
+        "2027-01-18": 1.1,
+        "2027-01-19": 1.2,
+        "2027-01-20": 1.2,
+        "2027-01-21": 0.5
+      },
+      "checkpoint_date": "2027-01-25",
+      "study_slot": "core hours 15:00-17:00"
+    },
+    {
+      "seq": 6,
+      "module_id": "M-DE-202",
+      "title": "Production Airflow: SLAs, retries, backfills",
+      "hours": 6,
+      "prerequisites": [
+        "M-DE-201"
+      ],
+      "skills": {
+        "airflow": 3
+      },
+      "closes_gaps": [
+        "airflow"
+      ],
+      "must_have": true,
+      "priority": 2.4,
+      "rationale": [
+        "JD-DE2 v3 requires L3",
+        "interview: Has only used cron; orchestration concepts shaky",
+        "Week-1 #4: The Airflow DAG naming convention is undocumented; ask Vikram before creating new DAGs."
+      ],
+      "on_the_job_notes": [
+        "The Airflow DAG naming convention is undocumented; ask Vikram before creating new DAGs."
+      ],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Ship the nightly settlement extract DAG with SLA-miss alerts, 3 retries and a documented backfill",
+        "task_type": "hands_on_lab",
+        "rubric": "RB-LAB v2",
+        "criteria": [
+          {
+            "criterion": "Functional correctness",
+            "weight": 0.4,
+            "evidence": "task output / test run"
+          },
+          {
+            "criterion": "Code quality & readability",
+            "weight": 0.2,
+            "evidence": "PR diff"
+          },
+          {
+            "criterion": "Testing & validation",
+            "weight": 0.2,
+            "evidence": "tests / checks added"
+          },
+          {
+            "criterion": "Explanation of design choices",
+            "weight": 0.2,
+            "evidence": "5-min walkthrough"
+          }
+        ],
+        "scale": "1-4 (1 not yet, 2 developing, 3 meets, 4 exceeds)",
+        "pass_threshold_pct": 70,
+        "reviewer_role": "sme",
+        "reviewer": "Vikram Iyer (Staff Data Engineer)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-29",
+      "allocation": {
+        "2027-01-21": 0.7,
+        "2027-01-22": 1.2,
+        "2027-01-25": 1.2,
+        "2027-01-27": 1.2,
+        "2027-01-28": 1.2,
+        "2027-01-29": 0.5
+      },
+      "checkpoint_date": "2027-02-01",
+      "study_slot": "core hours 15:00-17:00"
+    },
+    {
+      "seq": 7,
+      "module_id": "M-DE-220",
+      "title": "dbt modelling on the warehouse",
+      "hours": 6,
+      "prerequisites": [
+        "M-DE-101"
+      ],
+      "skills": {
+        "dbt": 2,
+        "data_modeling": 3
+      },
+      "closes_gaps": [
+        "dbt"
+      ],
+      "must_have": true,
+      "priority": 1.2,
+      "rationale": [
+        "JD-DE2 v3 requires L2"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Model the settlement mart in dbt with tests and docs",
+        "task_type": "hands_on_lab",
+        "rubric": "RB-LAB v2",
+        "criteria": [
+          {
+            "criterion": "Functional correctness",
+            "weight": 0.4,
+            "evidence": "task output / test run"
+          },
+          {
+            "criterion": "Code quality & readability",
+            "weight": 0.2,
+            "evidence": "PR diff"
+          },
+          {
+            "criterion": "Testing & validation",
+            "weight": 0.2,
+            "evidence": "tests / checks added"
+          },
+          {
+            "criterion": "Explanation of design choices",
+            "weight": 0.2,
+            "evidence": "5-min walkthrough"
+          }
+        ],
+        "scale": "1-4 (1 not yet, 2 developing, 3 meets, 4 exceeds)",
+        "pass_threshold_pct": 70,
+        "reviewer_role": "sme",
+        "reviewer": "Vikram Iyer (Staff Data Engineer)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2027-01-29",
+      "end_date": "2027-02-05",
+      "allocation": {
+        "2027-01-29": 0.7,
+        "2027-02-01": 1.2,
+        "2027-02-02": 1.2,
+        "2027-02-03": 1.2,
+        "2027-02-04": 1.2,
+        "2027-02-05": 0.5
+      },
+      "checkpoint_date": "2027-02-08",
+      "study_slot": "core hours 15:00-17:00"
+    },
+    {
+      "seq": 8,
+      "module_id": "M-BEH-130",
+      "title": "Stakeholder communication for data teams",
+      "hours": 3,
+      "prerequisites": [],
+      "skills": {
+        "stakeholder_communication": 3
+      },
+      "closes_gaps": [],
+      "must_have": true,
+      "priority": 0.5,
+      "rationale": [
+        "Week-1 #6 (semantic match): Expect to present pipeline health at the fortnightly ops review with the payments platform"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Write two Monday reconciliation summaries accepted by finance controllers without rework",
+        "task_type": "written_artifact",
+        "rubric": "RB-WRITTEN v2",
+        "criteria": [
+          {
+            "criterion": "Clarity & structure",
+            "weight": 0.35,
+            "evidence": "artifact"
+          },
+          {
+            "criterion": "Accuracy",
+            "weight": 0.35,
+            "evidence": "artifact vs source data"
+          },
+          {
+            "criterion": "Audience fit",
+            "weight": 0.3,
+            "evidence": "stakeholder acceptance"
+          }
+        ],
+        "scale": "1-4",
+        "pass_threshold_pct": 70,
+        "reviewer_role": "manager",
+        "reviewer": "Sandeep Kulkarni (reporting manager)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-11",
+      "allocation": {
+        "2027-02-05": 0.7,
+        "2027-02-08": 0.6,
+        "2027-02-09": 0.6,
+        "2027-02-10": 0.6,
+        "2027-02-11": 0.5
+      },
+      "checkpoint_date": "2027-02-15",
+      "study_slot": "core hours 15:00-17:00"
+    }
+  ],
+  "final_checkpoint": "Probation checkpoint review with reporting manager - AI supplies evidence pack; probation outcome is a HUMAN decision",
+  "rules_version": "rules-3.2",
+  "features_used": {
+    "fitment_gap.improvement_severity": 0.6667,
+    "fitment_gap.interview_strength": 0.85,
+    "fitment_gap.jd_skill_coverage": 0.7583,
+    "fitment_gap.skill_gap_index": 0.26,
+    "fitment_gap.unsaid_responsibility_delta": 0.5,
+    "schedule_capacity.high_load_weeks_8w": 1,
+    "schedule_capacity.rotational_shift": false,
+    "schedule_capacity.weekly_available_hours_4w": 4.8
+  },
+  "backlog": [],
+  "projected_completion": "2027-02-15",
+  "deadline_risk": false,
+  "total_hours": 35,
+  "prerequisites_preserved": true,
+  "evaluation_policy": "pass-first: a module starts only after every prerequisite has passed its checkpoint",
+  "recalculated_as_of": "2026-12-28",
+  "frozen_modules": [
+    "M-DE-210",
+    "M-DOM-120",
+    "M-OPS-150"
+  ],
+  "lineage": {
+    "dataset": {
+      "raw_sources": "a0a809840ef6a6a8",
+      "silver_tables": "0b991e068ec1a1fb"
+    },
+    "feature_set_version": "fr-2.1.0+code.a6196fd2+reg.90fd0a58",
+    "run_id": "20261216T190900-5cc6",
+    "rules": "rules-3.2",
+    "inputs": [
+      "M-BEH-130",
+      "M-DE-201",
+      "M-DE-202",
+      "M-DE-210",
+      "M-DE-220",
+      "M-DOM-120",
+      "M-LEG-160",
+      "M-OPS-150"
+    ],
+    "trigger_event": "EVT-9001",
+    "parent_version": 1
+  },
+  "plan_id": "PLAN-EMP1001",
+  "version": 2
+}

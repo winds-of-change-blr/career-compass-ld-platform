@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+runtime/
+.venv/
+.idea/
+.vscode/
+.codex/
+report/build/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local secrets and machine/tool files
+.env
+.DS_Store
+.agents/
+.claude/
+build/

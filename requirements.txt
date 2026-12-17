@@ -1,0 +1,4 @@
+# Dependencies for the Streamlit demo app (used by Streamlit Community Cloud).
+# Installs Vishal's ldp package from prototype/ (which pulls in its own dependencies) plus Streamlit.
+./prototype
+streamlit>=1.40

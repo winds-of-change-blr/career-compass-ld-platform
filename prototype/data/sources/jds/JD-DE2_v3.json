@@ -1,0 +1,60 @@
+{
+  "jd_id": "JD-DE2",
+  "version": 3,
+  "status": "active",
+  "effective_from": "2026-09-15",
+  "title": "Data Engineer II",
+  "summary": "Own production Airflow pipelines on AWS with automated data quality gates, dbt models and Spark jobs; partner with finance stakeholders on reconciliation datasets.",
+  "requirements": [
+    {
+      "skill": "python",
+      "level": 3,
+      "priority": "must"
+    },
+    {
+      "skill": "sql",
+      "level": 3,
+      "priority": "must"
+    },
+    {
+      "skill": "airflow",
+      "level": 3,
+      "priority": "must"
+    },
+    {
+      "skill": "data_quality",
+      "level": 3,
+      "priority": "must"
+    },
+    {
+      "skill": "spark",
+      "level": 2,
+      "priority": "must"
+    },
+    {
+      "skill": "dbt",
+      "level": 2,
+      "priority": "should"
+    },
+    {
+      "skill": "aws",
+      "level": 2,
+      "priority": "should"
+    },
+    {
+      "skill": "git",
+      "level": 2,
+      "priority": "should"
+    },
+    {
+      "skill": "data_modeling",
+      "level": 2,
+      "priority": "should"
+    },
+    {
+      "skill": "stakeholder_communication",
+      "level": 2,
+      "priority": "should"
+    }
+  ]
+}

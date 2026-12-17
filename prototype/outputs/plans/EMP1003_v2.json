@@ -1,0 +1,964 @@
+{
+  "pid": "P-8f3b9eb8aa",
+  "employee_id": "EMP1003",
+  "display_name": "Priya Nair",
+  "track": "workstack_shift",
+  "role": "Backend Engineer II",
+  "target_role": null,
+  "assignment_id": "POC-117",
+  "deadline": "2027-01-19",
+  "status": "UPDATED_PENDING_MANAGER_ACK",
+  "gap_analysis": [
+    {
+      "skill": "llm_evaluation",
+      "current": 0,
+      "target": 2,
+      "weight": 1.3,
+      "sources": [
+        {
+          "source": "stack_must",
+          "severity": "high",
+          "why": "escalated nice->must by adhoc doc (kickoff transcript)"
+        }
+      ],
+      "priority": 2.6,
+      "must_have": true
+    },
+    {
+      "skill": "azure",
+      "current": 0,
+      "target": 2,
+      "weight": 1.05,
+      "sources": [
+        {
+          "source": "stack_must",
+          "severity": "medium",
+          "why": "POC-117 must-have stack"
+        },
+        {
+          "source": "adhoc_doc",
+          "severity": "low",
+          "why": "mentioned in adhoc/transcript_POC117_kickoff.txt"
+        }
+      ],
+      "priority": 2.1,
+      "must_have": true
+    },
+    {
+      "skill": "azure_openai",
+      "current": 0,
+      "target": 2,
+      "weight": 1.05,
+      "sources": [
+        {
+          "source": "stack_must",
+          "severity": "medium",
+          "why": "POC-117 must-have stack"
+        },
+        {
+          "source": "adhoc_doc",
+          "severity": "low",
+          "why": "mentioned in adhoc/transcript_POC117_kickoff.txt"
+        }
+      ],
+      "priority": 2.1,
+      "must_have": true
+    },
+    {
+      "skill": "azure_ai_search",
+      "current": 0,
+      "target": 2,
+      "weight": 1.05,
+      "sources": [
+        {
+          "source": "stack_must",
+          "severity": "medium",
+          "why": "POC-117 must-have stack"
+        },
+        {
+          "source": "adhoc_doc",
+          "severity": "low",
+          "why": "mentioned in adhoc/transcript_POC117_kickoff.txt"
+        }
+      ],
+      "priority": 2.1,
+      "must_have": true
+    },
+    {
+      "skill": "fastapi",
+      "current": 0,
+      "target": 2,
+      "weight": 1.05,
+      "sources": [
+        {
+          "source": "stack_must",
+          "severity": "medium",
+          "why": "POC-117 must-have stack"
+        },
+        {
+          "source": "adhoc_doc",
+          "severity": "low",
+          "why": "mentioned in adhoc/transcript_POC117_kickoff.txt"
+        }
+      ],
+      "priority": 2.1,
+      "must_have": true
+    },
+    {
+      "skill": "prompt_engineering",
+      "current": 0,
+      "target": 2,
+      "weight": 1.0,
+      "sources": [
+        {
+          "source": "stack_must",
+          "severity": "medium",
+          "why": "POC-117 must-have stack"
+        }
+      ],
+      "priority": 2.0,
+      "must_have": true
+    },
+    {
+      "skill": "embeddings_vector_search",
+      "current": 0,
+      "target": 2,
+      "weight": 1.0,
+      "sources": [
+        {
+          "source": "stack_must",
+          "severity": "medium",
+          "why": "POC-117 must-have stack"
+        }
+      ],
+      "priority": 2.0,
+      "must_have": true
+    },
+    {
+      "skill": "rag",
+      "current": 0,
+      "target": 2,
+      "weight": 1.0,
+      "sources": [
+        {
+          "source": "stack_must",
+          "severity": "medium",
+          "why": "POC-117 must-have stack"
+        }
+      ],
+      "priority": 2.0,
+      "must_have": true
+    },
+    {
+      "skill": "responsible_ai",
+      "current": 0,
+      "target": 2,
+      "weight": 1.0,
+      "sources": [
+        {
+          "source": "stack_must",
+          "severity": "medium",
+          "why": "POC-117 must-have stack"
+        }
+      ],
+      "priority": 2.0,
+      "must_have": true
+    },
+    {
+      "skill": "python",
+      "current": 1,
+      "target": 2,
+      "weight": 1.0,
+      "sources": [
+        {
+          "source": "stack_must",
+          "severity": "medium",
+          "why": "POC-117 must-have stack"
+        }
+      ],
+      "priority": 1.0,
+      "must_have": true
+    },
+    {
+      "skill": "demo_storytelling",
+      "current": 0,
+      "target": 2,
+      "weight": 0.24,
+      "sources": [
+        {
+          "source": "stack_nice",
+          "severity": "low",
+          "why": "POC-117 nice-to-have"
+        }
+      ],
+      "priority": 0.48,
+      "must_have": false
+    }
+  ],
+  "items": [
+    {
+      "seq": 1,
+      "module_id": "M-GA-405",
+      "title": "Azure fundamentals (AZ-900 path)",
+      "hours": 4,
+      "prerequisites": [],
+      "skills": {
+        "azure": 2
+      },
+      "closes_gaps": [
+        "azure"
+      ],
+      "must_have": true,
+      "priority": 2.1,
+      "rationale": [
+        "POC-117 must-have stack",
+        "mentioned in adhoc/transcript_POC117_kickoff.txt"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Pass AZ-900 practice test >=80%",
+        "task_type": "knowledge_check",
+        "rubric": "RB-KC v1",
+        "criteria": [
+          {
+            "criterion": "Quiz score",
+            "weight": 1.0,
+            "evidence": "LMS quiz"
+          }
+        ],
+        "scale": "percent",
+        "pass_threshold_pct": 80,
+        "reviewer_role": "sme",
+        "reviewer": "Dr. Meera Krishnan (AI Architect)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "COMPLETED",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-15",
+      "allocation": {
+        "2026-12-14": 2.0,
+        "2026-12-15": 2.0
+      },
+      "checkpoint_date": "2026-12-15",
+      "study_slot": "core hours 15:00-17:00",
+      "frozen": true
+    },
+    {
+      "seq": 2,
+      "module_id": "M-GA-401",
+      "title": "Python for Java engineers",
+      "hours": 5,
+      "prerequisites": [],
+      "skills": {
+        "python": 2
+      },
+      "closes_gaps": [
+        "python"
+      ],
+      "must_have": true,
+      "priority": 1.0,
+      "rationale": [
+        "POC-117 must-have stack"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Port a small Java utility to idiomatic, tested Python",
+        "task_type": "hands_on_lab",
+        "rubric": "RB-LAB v2",
+        "criteria": [
+          {
+            "criterion": "Functional correctness",
+            "weight": 0.4,
+            "evidence": "task output / test run"
+          },
+          {
+            "criterion": "Code quality & readability",
+            "weight": 0.2,
+            "evidence": "PR diff"
+          },
+          {
+            "criterion": "Testing & validation",
+            "weight": 0.2,
+            "evidence": "tests / checks added"
+          },
+          {
+            "criterion": "Explanation of design choices",
+            "weight": 0.2,
+            "evidence": "5-min walkthrough"
+          }
+        ],
+        "scale": "1-4 (1 not yet, 2 developing, 3 meets, 4 exceeds)",
+        "pass_threshold_pct": 70,
+        "reviewer_role": "sme",
+        "reviewer": "Dr. Meera Krishnan (AI Architect)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "AWAITING_EVALUATION",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-18",
+      "allocation": {
+        "2026-12-16": 2.0,
+        "2026-12-17": 2.0,
+        "2026-12-18": 1.0
+      },
+      "checkpoint_date": "2026-12-21",
+      "study_slot": "core hours 15:00-17:00",
+      "frozen": true
+    },
+    {
+      "seq": 3,
+      "module_id": "M-GA-410",
+      "title": "Azure OpenAI service essentials",
+      "hours": 4,
+      "prerequisites": [
+        "M-GA-405",
+        "M-GA-401"
+      ],
+      "skills": {
+        "azure_openai": 2
+      },
+      "closes_gaps": [
+        "azure_openai"
+      ],
+      "must_have": true,
+      "priority": 2.1,
+      "rationale": [
+        "POC-117 must-have stack",
+        "mentioned in adhoc/transcript_POC117_kickoff.txt"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Call GPT-4o via Azure OpenAI with managed identity and token budgeting",
+        "task_type": "hands_on_lab",
+        "rubric": "RB-LAB v2",
+        "criteria": [
+          {
+            "criterion": "Functional correctness",
+            "weight": 0.4,
+            "evidence": "task output / test run"
+          },
+          {
+            "criterion": "Code quality & readability",
+            "weight": 0.2,
+            "evidence": "PR diff"
+          },
+          {
+            "criterion": "Testing & validation",
+            "weight": 0.2,
+            "evidence": "tests / checks added"
+          },
+          {
+            "criterion": "Explanation of design choices",
+            "weight": 0.2,
+            "evidence": "5-min walkthrough"
+          }
+        ],
+        "scale": "1-4 (1 not yet, 2 developing, 3 meets, 4 exceeds)",
+        "pass_threshold_pct": 70,
+        "reviewer_role": "sme",
+        "reviewer": "Dr. Meera Krishnan (AI Architect)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-23",
+      "allocation": {
+        "2026-12-22": 2.0,
+        "2026-12-23": 2.0
+      },
+      "checkpoint_date": "2026-12-24",
+      "study_slot": "pre-shift 16:00-18:00"
+    },
+    {
+      "seq": 4,
+      "module_id": "M-GA-415",
+      "title": "Prompt engineering patterns",
+      "hours": 3,
+      "prerequisites": [
+        "M-GA-410"
+      ],
+      "skills": {
+        "prompt_engineering": 3
+      },
+      "closes_gaps": [
+        "prompt_engineering"
+      ],
+      "must_have": true,
+      "priority": 2.0,
+      "rationale": [
+        "POC-117 must-have stack"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Write a versioned prompt set with 10 test cases",
+        "task_type": "hands_on_lab",
+        "rubric": "RB-LAB v2",
+        "criteria": [
+          {
+            "criterion": "Functional correctness",
+            "weight": 0.4,
+            "evidence": "task output / test run"
+          },
+          {
+            "criterion": "Code quality & readability",
+            "weight": 0.2,
+            "evidence": "PR diff"
+          },
+          {
+            "criterion": "Testing & validation",
+            "weight": 0.2,
+            "evidence": "tests / checks added"
+          },
+          {
+            "criterion": "Explanation of design choices",
+            "weight": 0.2,
+            "evidence": "5-min walkthrough"
+          }
+        ],
+        "scale": "1-4 (1 not yet, 2 developing, 3 meets, 4 exceeds)",
+        "pass_threshold_pct": 70,
+        "reviewer_role": "sme",
+        "reviewer": "Dr. Meera Krishnan (AI Architect)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2026-12-28",
+      "end_date": "2026-12-29",
+      "allocation": {
+        "2026-12-28": 2.0,
+        "2026-12-29": 1.0
+      },
+      "checkpoint_date": "2026-12-30",
+      "study_slot": "core hours 15:00-17:00"
+    },
+    {
+      "seq": 5,
+      "module_id": "M-GA-420",
+      "title": "Embeddings & vector search",
+      "hours": 4,
+      "prerequisites": [
+        "M-GA-410"
+      ],
+      "skills": {
+        "embeddings_vector_search": 3
+      },
+      "closes_gaps": [
+        "embeddings_vector_search"
+      ],
+      "must_have": true,
+      "priority": 2.0,
+      "rationale": [
+        "POC-117 must-have stack"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [
+        {
+          "doc": "adhoc/transcript_POC117_kickoff.txt#3",
+          "score": 0.1327
+        }
+      ],
+      "evaluation": {
+        "task": "Embed 500 policy chunks and report recall@5",
+        "task_type": "hands_on_lab",
+        "rubric": "RB-LAB v2",
+        "criteria": [
+          {
+            "criterion": "Functional correctness",
+            "weight": 0.4,
+            "evidence": "task output / test run"
+          },
+          {
+            "criterion": "Code quality & readability",
+            "weight": 0.2,
+            "evidence": "PR diff"
+          },
+          {
+            "criterion": "Testing & validation",
+            "weight": 0.2,
+            "evidence": "tests / checks added"
+          },
+          {
+            "criterion": "Explanation of design choices",
+            "weight": 0.2,
+            "evidence": "5-min walkthrough"
+          }
+        ],
+        "scale": "1-4 (1 not yet, 2 developing, 3 meets, 4 exceeds)",
+        "pass_threshold_pct": 70,
+        "reviewer_role": "sme",
+        "reviewer": "Dr. Meera Krishnan (AI Architect)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2026-12-29",
+      "end_date": "2026-12-31",
+      "allocation": {
+        "2026-12-29": 1.0,
+        "2026-12-30": 2.0,
+        "2026-12-31": 1.0
+      },
+      "checkpoint_date": "2027-01-04",
+      "study_slot": "core hours 15:00-17:00"
+    },
+    {
+      "seq": 6,
+      "module_id": "M-GA-445",
+      "title": "Responsible AI: PII guardrails & content safety",
+      "hours": 3,
+      "prerequisites": [
+        "M-GA-410"
+      ],
+      "skills": {
+        "responsible_ai": 3
+      },
+      "closes_gaps": [
+        "responsible_ai"
+      ],
+      "must_have": true,
+      "priority": 2.0,
+      "rationale": [
+        "POC-117 must-have stack"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Demonstrate PII redaction before prompts leave the tenant",
+        "task_type": "hands_on_lab",
+        "rubric": "RB-LAB v2",
+        "criteria": [
+          {
+            "criterion": "Functional correctness",
+            "weight": 0.4,
+            "evidence": "task output / test run"
+          },
+          {
+            "criterion": "Code quality & readability",
+            "weight": 0.2,
+            "evidence": "PR diff"
+          },
+          {
+            "criterion": "Testing & validation",
+            "weight": 0.2,
+            "evidence": "tests / checks added"
+          },
+          {
+            "criterion": "Explanation of design choices",
+            "weight": 0.2,
+            "evidence": "5-min walkthrough"
+          }
+        ],
+        "scale": "1-4 (1 not yet, 2 developing, 3 meets, 4 exceeds)",
+        "pass_threshold_pct": 70,
+        "reviewer_role": "sme",
+        "reviewer": "Dr. Meera Krishnan (AI Architect)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2026-12-31",
+      "end_date": "2027-01-04",
+      "allocation": {
+        "2026-12-31": 1.0,
+        "2027-01-04": 2.0
+      },
+      "checkpoint_date": "2027-01-05",
+      "study_slot": "core hours 15:00-17:00"
+    },
+    {
+      "seq": 7,
+      "module_id": "M-GA-425",
+      "title": "Azure AI Search for RAG",
+      "hours": 4,
+      "prerequisites": [
+        "M-GA-420"
+      ],
+      "skills": {
+        "azure_ai_search": 3
+      },
+      "closes_gaps": [
+        "azure_ai_search"
+      ],
+      "must_have": true,
+      "priority": 2.1,
+      "rationale": [
+        "POC-117 must-have stack",
+        "mentioned in adhoc/transcript_POC117_kickoff.txt"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [
+        {
+          "doc": "adhoc/transcript_POC117_kickoff.txt#3",
+          "score": 0.2033
+        }
+      ],
+      "evaluation": {
+        "task": "Build a vector + keyword hybrid index with semantic ranker",
+        "task_type": "hands_on_lab",
+        "rubric": "RB-LAB v2",
+        "criteria": [
+          {
+            "criterion": "Functional correctness",
+            "weight": 0.4,
+            "evidence": "task output / test run"
+          },
+          {
+            "criterion": "Code quality & readability",
+            "weight": 0.2,
+            "evidence": "PR diff"
+          },
+          {
+            "criterion": "Testing & validation",
+            "weight": 0.2,
+            "evidence": "tests / checks added"
+          },
+          {
+            "criterion": "Explanation of design choices",
+            "weight": 0.2,
+            "evidence": "5-min walkthrough"
+          }
+        ],
+        "scale": "1-4 (1 not yet, 2 developing, 3 meets, 4 exceeds)",
+        "pass_threshold_pct": 70,
+        "reviewer_role": "sme",
+        "reviewer": "Dr. Meera Krishnan (AI Architect)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2027-01-05",
+      "end_date": "2027-01-06",
+      "allocation": {
+        "2027-01-05": 2.0,
+        "2027-01-06": 2.0
+      },
+      "checkpoint_date": "2027-01-07",
+      "study_slot": "core hours 15:00-17:00"
+    },
+    {
+      "seq": 8,
+      "module_id": "M-GA-430",
+      "title": "RAG patterns end-to-end (build lab)",
+      "hours": 6,
+      "prerequisites": [
+        "M-GA-425",
+        "M-GA-415"
+      ],
+      "skills": {
+        "rag": 3
+      },
+      "closes_gaps": [
+        "rag"
+      ],
+      "must_have": true,
+      "priority": 2.0,
+      "rationale": [
+        "POC-117 must-have stack"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Answer 20 claims questions with citations",
+        "task_type": "hands_on_lab",
+        "rubric": "RB-LAB v2",
+        "criteria": [
+          {
+            "criterion": "Functional correctness",
+            "weight": 0.4,
+            "evidence": "task output / test run"
+          },
+          {
+            "criterion": "Code quality & readability",
+            "weight": 0.2,
+            "evidence": "PR diff"
+          },
+          {
+            "criterion": "Testing & validation",
+            "weight": 0.2,
+            "evidence": "tests / checks added"
+          },
+          {
+            "criterion": "Explanation of design choices",
+            "weight": 0.2,
+            "evidence": "5-min walkthrough"
+          }
+        ],
+        "scale": "1-4 (1 not yet, 2 developing, 3 meets, 4 exceeds)",
+        "pass_threshold_pct": 70,
+        "reviewer_role": "sme",
+        "reviewer": "Dr. Meera Krishnan (AI Architect)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-12",
+      "allocation": {
+        "2027-01-08": 2.0,
+        "2027-01-11": 2.0,
+        "2027-01-12": 2.0
+      },
+      "checkpoint_date": "2027-01-13",
+      "study_slot": "pre-shift 16:00-18:00"
+    },
+    {
+      "seq": 9,
+      "module_id": "M-GA-440",
+      "title": "LLM evaluation & groundedness testing",
+      "hours": 4,
+      "prerequisites": [
+        "M-GA-430"
+      ],
+      "skills": {
+        "llm_evaluation": 3
+      },
+      "closes_gaps": [
+        "llm_evaluation"
+      ],
+      "must_have": true,
+      "priority": 2.6,
+      "rationale": [
+        "escalated nice->must by adhoc doc (kickoff transcript)"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Ship an eval harness reporting groundedness >=0.8",
+        "task_type": "hands_on_lab",
+        "rubric": "RB-LAB v2",
+        "criteria": [
+          {
+            "criterion": "Functional correctness",
+            "weight": 0.4,
+            "evidence": "task output / test run"
+          },
+          {
+            "criterion": "Code quality & readability",
+            "weight": 0.2,
+            "evidence": "PR diff"
+          },
+          {
+            "criterion": "Testing & validation",
+            "weight": 0.2,
+            "evidence": "tests / checks added"
+          },
+          {
+            "criterion": "Explanation of design choices",
+            "weight": 0.2,
+            "evidence": "5-min walkthrough"
+          }
+        ],
+        "scale": "1-4 (1 not yet, 2 developing, 3 meets, 4 exceeds)",
+        "pass_threshold_pct": 70,
+        "reviewer_role": "sme",
+        "reviewer": "Dr. Meera Krishnan (AI Architect)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-18",
+      "allocation": {
+        "2027-01-15": 2.0,
+        "2027-01-18": 2.0
+      },
+      "checkpoint_date": "2027-01-19",
+      "study_slot": "core hours 15:00-17:00"
+    },
+    {
+      "seq": 10,
+      "module_id": "M-GA-450",
+      "title": "FastAPI service wrapper for the PoC",
+      "hours": 3,
+      "prerequisites": [
+        "M-GA-430"
+      ],
+      "skills": {
+        "fastapi": 2
+      },
+      "closes_gaps": [
+        "fastapi"
+      ],
+      "must_have": true,
+      "priority": 2.1,
+      "rationale": [
+        "POC-117 must-have stack",
+        "mentioned in adhoc/transcript_POC117_kickoff.txt"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [
+        {
+          "doc": "adhoc/transcript_POC117_kickoff.txt#3",
+          "score": 0.1283
+        }
+      ],
+      "evaluation": {
+        "task": "Expose the RAG chain as an authenticated FastAPI endpoint",
+        "task_type": "hands_on_lab",
+        "rubric": "RB-LAB v2",
+        "criteria": [
+          {
+            "criterion": "Functional correctness",
+            "weight": 0.4,
+            "evidence": "task output / test run"
+          },
+          {
+            "criterion": "Code quality & readability",
+            "weight": 0.2,
+            "evidence": "PR diff"
+          },
+          {
+            "criterion": "Testing & validation",
+            "weight": 0.2,
+            "evidence": "tests / checks added"
+          },
+          {
+            "criterion": "Explanation of design choices",
+            "weight": 0.2,
+            "evidence": "5-min walkthrough"
+          }
+        ],
+        "scale": "1-4 (1 not yet, 2 developing, 3 meets, 4 exceeds)",
+        "pass_threshold_pct": 70,
+        "reviewer_role": "sme",
+        "reviewer": "Dr. Meera Krishnan (AI Architect)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "SCHEDULED",
+      "start_date": "2027-01-19",
+      "end_date": "2027-01-20",
+      "allocation": {
+        "2027-01-19": 2.0,
+        "2027-01-20": 1.0
+      },
+      "checkpoint_date": "2027-01-21",
+      "study_slot": "core hours 15:00-17:00"
+    }
+  ],
+  "final_checkpoint": "POC-117 demo to steering committee - scored on RB-POCDEMO by PoC lead + architect",
+  "rules_version": "rules-3.2",
+  "features_used": {
+    "fitment_gap.jd_skill_coverage": 0.1019,
+    "fitment_gap.ramp_up_urgency": 0.6667,
+    "fitment_gap.skill_gap_index": 0.8981,
+    "fitment_gap.stack_delta": 1.0,
+    "schedule_capacity.high_load_weeks_8w": 1,
+    "schedule_capacity.rotational_shift": true,
+    "schedule_capacity.weekly_available_hours_4w": 9.0
+  },
+  "backlog": [
+    {
+      "seq": 11,
+      "module_id": "M-GA-460",
+      "title": "Demo storytelling for PoCs",
+      "hours": 2,
+      "prerequisites": [
+        "M-GA-430"
+      ],
+      "skills": {
+        "demo_storytelling": 3
+      },
+      "closes_gaps": [
+        "demo_storytelling"
+      ],
+      "must_have": false,
+      "priority": 0.48,
+      "rationale": [
+        "POC-117 nice-to-have"
+      ],
+      "on_the_job_notes": [],
+      "reference_docs": [],
+      "evaluation": {
+        "task": "Run the PoC demo dry-run scored by PoC lead and architect",
+        "task_type": "poc_demo",
+        "rubric": "RB-POCDEMO v1",
+        "criteria": [
+          {
+            "criterion": "Working end-to-end demo",
+            "weight": 0.35,
+            "evidence": "live demo"
+          },
+          {
+            "criterion": "Groundedness >= 0.8 on eval set",
+            "weight": 0.25,
+            "evidence": "eval report"
+          },
+          {
+            "criterion": "PII guardrails demonstrated",
+            "weight": 0.2,
+            "evidence": "redaction test"
+          },
+          {
+            "criterion": "Narrative & success metrics",
+            "weight": 0.2,
+            "evidence": "panel scoring"
+          }
+        ],
+        "scale": "1-4",
+        "pass_threshold_pct": 75,
+        "reviewer_role": "poc_lead",
+        "reviewer": "Dr. Meera Krishnan (PoC lead)",
+        "second_reviewer": "L&D partner spot-check (10% sample)",
+        "sign_off": "Reviewer signs off in LMS; employee may contest within 5 working days"
+      },
+      "status": "MOVED_TO_POST_ASSIGNMENT_BACKLOG"
+    }
+  ],
+  "projected_completion": "2027-01-21",
+  "deadline_risk": true,
+  "total_hours": 40,
+  "prerequisites_preserved": true,
+  "evaluation_policy": "pass-first: a module starts only after every prerequisite has passed its checkpoint",
+  "escalation": {
+    "to": "reporting manager + PoC lead",
+    "must_have_hours": 31,
+    "current_weekly_hours": 10.0,
+    "recommended_weekly_hours": 12,
+    "options": [
+      "raise the study budget to 12 h/week from 2026-12-21 until the demo (simulated: meets the deadline)",
+      "pair-program the RAG lab with the PoC lead (counts as evaluated practice)",
+      "negotiate demo scope: demo the RAG chain from a notebook and move the FastAPI wrapper after the demo"
+    ],
+    "decision": "HUMAN - manager chooses an option; system re-plans on the resulting event"
+  },
+  "recalculated_as_of": "2026-12-21",
+  "frozen_modules": [
+    "M-GA-401",
+    "M-GA-405"
+  ],
+  "lineage": {
+    "dataset": {
+      "raw_sources": "a0a809840ef6a6a8",
+      "silver_tables": "0b991e068ec1a1fb"
+    },
+    "feature_set_version": "fr-2.1.0+code.a6196fd2+reg.90fd0a58",
+    "run_id": "20261216T190900-5cc6",
+    "rules": "rules-3.2",
+    "inputs": [
+      "M-GA-401",
+      "M-GA-405",
+      "M-GA-410",
+      "M-GA-415",
+      "M-GA-420",
+      "M-GA-425",
+      "M-GA-430",
+      "M-GA-440",
+      "M-GA-445",
+      "M-GA-450",
+      "M-GA-460"
+    ],
+    "trigger_event": "EVT-9003",
+    "parent_version": 1
+  },
+  "plan_id": "PLAN-EMP1003",
+  "version": 2
+}

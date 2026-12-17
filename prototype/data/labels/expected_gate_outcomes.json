@@ -1,0 +1,64 @@
+{
+  "EMP1001": {
+    "expected": "PASS_WITH_WARNINGS"
+  },
+  "EMP1002": {
+    "expected": "PASS"
+  },
+  "EMP1003": {
+    "expected": "PASS"
+  },
+  "EMP1004": {
+    "expected": "QUARANTINED",
+    "reasons": [
+      "G01_mandatory_fields",
+      "G04_jd_version",
+      "G05_experience_consistency",
+      "G06_feedback_conflict",
+      "G07_schedule_feed_present"
+    ],
+    "defect": "missing JD version, contradictory experience, conflicting feedback, no roster feed, Aadhaar/PAN in resume"
+  },
+  "EMP1005": {
+    "expected": "QUARANTINED",
+    "reasons": [
+      "G08_dpdp_consent_purpose"
+    ],
+    "defect": "no DPDP consent for the L&D purpose"
+  },
+  "EMP1006": {
+    "expected": "QUARANTINED",
+    "reasons": [
+      "G09_date_sanity"
+    ],
+    "defect": "date of joining in the future"
+  },
+  "EMP1007": {
+    "expected": "QUARANTINED",
+    "reasons": [
+      "G02_schema_types"
+    ],
+    "defect": "wrong data type for experience"
+  },
+  "EMP1008": {
+    "expected": "QUARANTINED",
+    "reasons": [
+      "G04_jd_version"
+    ],
+    "defect": "references a retired JD version not in the repository"
+  },
+  "EMP1009": {
+    "expected": "QUARANTINED",
+    "reasons": [
+      "G03_required_documents"
+    ],
+    "defect": "promotion record without the mandatory 360 feedback"
+  },
+  "EMP1010": {
+    "expected": "QUARANTINED",
+    "reasons": [
+      "G02_schema_types"
+    ],
+    "defect": "unknown track value"
+  }
+}

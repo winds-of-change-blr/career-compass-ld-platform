@@ -1,0 +1,48 @@
+{
+  "_notice": "SYNTHETIC - simulated rubric scores to illustrate the skill-lift metric; not real assessment data",
+  "employee_id": "EMP1001",
+  "scores": {
+    "M-OPS-150": {
+      "Follows runbook steps": 4,
+      "Correct escalation decisions": 3,
+      "Handoff note quality": 3
+    },
+    "M-LEG-160": {
+      "Follows runbook steps": 3,
+      "Correct escalation decisions": 3,
+      "Handoff note quality": 3
+    },
+    "M-DOM-120": {
+      "Quiz score": 3.5
+    },
+    "M-BEH-130": {
+      "Clarity & structure": 3,
+      "Accuracy": 4,
+      "Audience fit": 3
+    },
+    "M-DE-201": {
+      "Functional correctness": 3,
+      "Code quality & readability": 3,
+      "Testing & validation": 3,
+      "Explanation of design choices": 3
+    },
+    "M-DE-202": {
+      "Functional correctness": 4,
+      "Code quality & readability": 3,
+      "Testing & validation": 3,
+      "Explanation of design choices": 3
+    },
+    "M-DE-210": {
+      "Functional correctness": 2,
+      "Code quality & readability": 3,
+      "Testing & validation": 2,
+      "Explanation of design choices": 3
+    },
+    "M-DE-220": {
+      "Functional correctness": 3,
+      "Code quality & readability": 3,
+      "Testing & validation": 3,
+      "Explanation of design choices": 4
+    }
+  }
+}

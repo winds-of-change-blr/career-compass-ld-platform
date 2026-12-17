@@ -1,0 +1,7 @@
+employee_or_team,event_type,start,end,load_factor,source
+team:data-platform,quarter_close_freeze,2026-12-29,2026-12-31,0.5,finance_calendar
+team:data-platform,sprint_release,2027-02-08,2027-02-12,0.5,jira_release_calendar
+team:payments-core,sprint_release,2027-01-18,2027-01-22,0.5,jira_release_calendar
+team:payments-core,audit,2027-02-22,2027-02-26,0.5,compliance_calendar
+EMP1003,poc_milestone_review,2027-01-08,2027-01-08,1.0,poc_tracker
+EMP1003,poc_demo,2027-01-29,2027-01-29,0.0,poc_tracker

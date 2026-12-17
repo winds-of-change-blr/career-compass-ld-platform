@@ -1,0 +1,17 @@
+{
+  "employee_pid": "P-fbbe4900d8",
+  "status": "PROVISIONAL - excluded from metrics, feature store and model training",
+  "modules": [
+    "M-ENG-105",
+    "M-DOM-120",
+    "M-OPS-150"
+  ],
+  "blocked_until": "data-steward ticket DQ-472711A7 resolved",
+  "reasons": [
+    "G01_mandatory_fields",
+    "G04_jd_version",
+    "G05_experience_consistency",
+    "G06_feedback_conflict",
+    "G07_schedule_feed_present"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "employee_id": "EMP1002",
+  "collected_at": "2026-11-20T12:00:00+05:30",
+  "responses": [
+    {
+      "rater_role": "peer",
+      "strengths": [
+        "incident handling under pressure",
+        "deep Java expertise"
+      ],
+      "improvements": [
+        {
+          "skill": "coaching_mentoring",
+          "severity": "high",
+          "note": "Takes over hard tickets himself instead of delegating"
+        }
+      ]
+    },
+    {
+      "rater_role": "direct_report_informal",
+      "strengths": [
+        "patient mentor in pairing sessions"
+      ],
+      "improvements": [
+        {
+          "skill": "design_reviews",
+          "severity": "medium",
+          "note": "Rarely writes RFCs; decisions stay in his head"
+        }
+      ]
+    },
+    {
+      "rater_role": "product_manager",
+      "strengths": [
+        "reliable delivery"
+      ],
+      "improvements": [
+        {
+          "skill": "stakeholder_communication",
+          "severity": "medium",
+          "note": "Needs to explain trade-offs to product in business terms"
+        },
+        {
+          "skill": "roadmap_estimation",
+          "severity": "medium",
+          "note": "Estimates slip on multi-team work"
+        }
+      ]
+    }
+  ]
+}

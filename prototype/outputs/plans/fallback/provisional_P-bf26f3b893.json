@@ -1,0 +1,13 @@
+{
+  "employee_pid": "P-bf26f3b893",
+  "status": "PROVISIONAL - excluded from metrics, feature store and model training",
+  "modules": [
+    "M-ENG-105",
+    "M-DOM-120",
+    "M-OPS-150"
+  ],
+  "blocked_until": "data-steward ticket DQ-F89DCA2D resolved",
+  "reasons": [
+    "G04_jd_version"
+  ]
+}

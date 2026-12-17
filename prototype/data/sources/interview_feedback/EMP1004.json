@@ -1,0 +1,42 @@
+{
+  "employee_id": "EMP1004",
+  "jd_ref": {
+    "jd_id": "JD-DE2",
+    "version": null
+  },
+  "event_time": "2026-11-20T15:00:00+05:30",
+  "panel": [
+    {
+      "panelist": "P-17",
+      "round": "technical",
+      "recommendation": "strong_hire",
+      "positives": [
+        {
+          "skill": "spark",
+          "rating": 5,
+          "note": "Excellent Spark tuning"
+        }
+      ],
+      "improvements": []
+    },
+    {
+      "panelist": "P-31",
+      "round": "technical",
+      "recommendation": "no_hire",
+      "positives": [
+        {
+          "skill": "spark",
+          "rating": 1,
+          "note": "Could not explain partitioning"
+        }
+      ],
+      "improvements": [
+        {
+          "skill": "spark",
+          "severity": "high",
+          "note": "Weak Spark fundamentals"
+        }
+      ]
+    }
+  ]
+}

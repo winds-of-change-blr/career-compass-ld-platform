@@ -1,0 +1,7 @@
+PRIYA NAIR
+Kochi | priya.n.dev@gmail.com | +91 97400 77889
+Backend Engineer with 5 years of experience.
+- Built Java / Spring Boot microservices for claims intake on Oracle (PL/SQL) and Kubernetes (AKS).
+- Designed REST APIs consumed by 3 partner insurers; Git-based CI/CD.
+- Basic Python scripting for log parsing.
+Skills: Java, Spring Boot, Oracle, PL/SQL, SQL, Kubernetes, Git, REST APIs

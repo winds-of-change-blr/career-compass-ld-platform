@@ -1,0 +1,116 @@
+# Unified feature registry: ONE definition per feature, served offline (DuckDB, point-in-time)
+# and online (SQLite) by the SAME transform function -> no training/serving skew.
+# leakage_class: none | target | future   (target/future are blocked from training & serving)
+# fairness_class: ok | protected | proxy_blocked  (protected/proxy_blocked are never model inputs)
+version: "fr-2.1.0"
+entity: employee_pid
+feature_views:
+  fitment_gap:
+    version: 2
+    ttl_days: 30
+    features:
+      jd_skill_coverage:
+        dtype: float
+        tracks: [onboarding, promotion, workstack_shift]
+        sources: [silver.skill_evidence, silver.jd_requirements]
+        formula: "sum(w_s * min(evid_s, req_s)/req_s) / sum(w_s) over JD skills; w=1.0 must, 0.6 should"
+        transform: ldp.stage4_features.transforms:jd_skill_coverage
+        leakage_class: none
+        fairness_class: ok
+      skill_gap_index:
+        dtype: float
+        tracks: [onboarding, promotion, workstack_shift]
+        sources: [silver.skill_evidence, silver.jd_requirements]
+        formula: "sum(w_s * max(0, req_s - evid_s)) / sum(w_s * req_s)"
+        transform: ldp.stage4_features.transforms:skill_gap_index
+        leakage_class: none
+        fairness_class: ok
+      interview_strength:
+        dtype: float
+        tracks: [onboarding]
+        sources: [silver.interview_feedback]
+        formula: "mean(panel rating on positives)/5; only feedback with event_time <= as_of"
+        transform: ldp.stage4_features.transforms:interview_strength
+        leakage_class: none
+        fairness_class: ok
+      improvement_severity:
+        dtype: float
+        tracks: [onboarding, promotion]
+        sources: [silver.interview_feedback, silver.appraisals, silver.feedback_360]
+        formula: "sum(sev_i)/(3*n_items), sev: low=1, medium=2, high=3"
+        transform: ldp.stage4_features.transforms:improvement_severity
+        leakage_class: none
+        fairness_class: ok
+      unsaid_responsibility_delta:
+        dtype: float
+        tracks: [onboarding]
+        sources: [silver.unsaid_items, silver.jd_requirements]
+        formula: "count(unsaid items tagged NOT_IN_JD) / count(all unsaid items)"
+        transform: ldp.stage4_features.transforms:unsaid_delta
+        leakage_class: none
+        fairness_class: ok
+      appraisal_strength:
+        dtype: float
+        tracks: [promotion]
+        sources: [silver.appraisals]
+        formula: "mean(rating/5) over cycles with cycle_end <= as_of, pro-rated by ACTIVE months (leave months excluded, not zero-filled)"
+        transform: ldp.stage4_features.transforms:appraisal_strength
+        leakage_class: none
+        fairness_class: ok
+      promotion_readiness_gap:
+        dtype: float
+        tracks: [promotion]
+        sources: [silver.competency_targets, silver.skill_evidence]
+        formula: "sum(max(0, target_c - current_c)) / sum(target_c) over target-role competency matrix"
+        transform: ldp.stage4_features.transforms:promotion_readiness_gap
+        leakage_class: none
+        fairness_class: ok
+      stack_delta:
+        dtype: float
+        tracks: [workstack_shift]
+        sources: [silver.skill_evidence, silver.assignment_brief]
+        formula: "1 - |current_stack ∩ target_stack| / |target_stack| (level>=2 counts as known)"
+        transform: ldp.stage4_features.transforms:stack_delta
+        leakage_class: none
+        fairness_class: ok
+      ramp_up_urgency:
+        dtype: float
+        tracks: [workstack_shift]
+        sources: [silver.assignment_brief, silver.schedule_days]
+        formula: "required_must_have_hours / available_learning_hours_before_deadline (>1 = infeasible)"
+        transform: ldp.stage4_features.transforms:ramp_up_urgency
+        leakage_class: none
+        fairness_class: ok
+  schedule_capacity:
+    version: 1
+    ttl_days: 1
+    features:
+      weekly_available_hours_4w:
+        dtype: float
+        sources: [silver.schedule_days]
+        formula: "mean weekly learning hours over next 4 weeks after leave/holiday/high-load adjustments"
+        transform: ldp.stage4_features.transforms:weekly_available_hours
+        leakage_class: none
+        fairness_class: ok
+      high_load_weeks_8w:
+        dtype: int
+        sources: [silver.schedule_days]
+        formula: "count of weeks in next 8 with release/audit/travel/PoC-demo/quarter-close load"
+        transform: ldp.stage4_features.transforms:high_load_weeks
+        leakage_class: none
+        fairness_class: ok
+      rotational_shift:
+        dtype: bool
+        sources: [silver.schedule_days]
+        formula: "employee on rotational shift roster"
+        transform: ldp.stage4_features.transforms:rotational_shift
+        leakage_class: none
+        fairness_class: protected      # used ONLY to realign study slots, never in readiness/priority scores
+# Columns that exist in the warehouse but must never reach training or serving.
+blocked_columns:
+  promotion_outcome:        {leakage_class: target,  reason: "label for readiness model"}
+  post_training_score:      {leakage_class: future,  reason: "only known after the plan is executed"}
+  poc_outcome:              {leakage_class: future,  reason: "known after PoC demo"}
+  probation_decision:       {leakage_class: future,  reason: "decided after onboarding; human-only decision"}
+  hours_logged_last_quarter: {fairness_class: proxy_blocked, reason: "proxy for leave / shift duty"}
+  leave_days_last_year:     {fairness_class: protected, reason: "DPDP purpose limitation + fairness"}

@@ -1,0 +1,135 @@
+{
+  "notice": "SYNTHETIC - simulated rubric scores to illustrate the skill-lift metric; not real assessment data",
+  "employee_id": "EMP1001",
+  "module_results": [
+    {
+      "module_id": "M-OPS-150",
+      "skill": "incident_management",
+      "rubric_pct": 85.0,
+      "threshold_pct": 75,
+      "passed": true,
+      "baseline_level": 0,
+      "post_level": 3,
+      "lift": 3,
+      "next_step": "-"
+    },
+    {
+      "module_id": "M-DOM-120",
+      "skill": "finance_recon_domain",
+      "rubric_pct": 87.5,
+      "threshold_pct": 80,
+      "passed": true,
+      "baseline_level": 0,
+      "post_level": 2,
+      "lift": 2,
+      "next_step": "-"
+    },
+    {
+      "module_id": "M-DE-210",
+      "skill": "data_quality",
+      "rubric_pct": 60.0,
+      "threshold_pct": 70,
+      "passed": false,
+      "baseline_level": 1,
+      "post_level": 1,
+      "lift": 0,
+      "next_step": "remediation + re-attempt (re-plan event)"
+    },
+    {
+      "module_id": "M-DE-201",
+      "skill": "airflow",
+      "rubric_pct": 75.0,
+      "threshold_pct": 70,
+      "passed": true,
+      "baseline_level": 1,
+      "post_level": 2,
+      "lift": 1,
+      "next_step": "-"
+    },
+    {
+      "module_id": "M-LEG-160",
+      "skill": "informatica",
+      "rubric_pct": 75.0,
+      "threshold_pct": 75,
+      "passed": true,
+      "baseline_level": 0,
+      "post_level": 2,
+      "lift": 2,
+      "next_step": "-"
+    },
+    {
+      "module_id": "M-DE-202",
+      "skill": "airflow",
+      "rubric_pct": 85.0,
+      "threshold_pct": 70,
+      "passed": true,
+      "baseline_level": 1,
+      "post_level": 3,
+      "lift": 2,
+      "next_step": "-"
+    },
+    {
+      "module_id": "M-DE-220",
+      "skill": "dbt",
+      "rubric_pct": 80.0,
+      "threshold_pct": 70,
+      "passed": true,
+      "baseline_level": 0,
+      "post_level": 2,
+      "lift": 2,
+      "next_step": "-"
+    }
+  ],
+  "per_gap": [
+    {
+      "skill": "incident_management",
+      "baseline": 0,
+      "target": 3,
+      "post": 3,
+      "lift": 3,
+      "target_met": true
+    },
+    {
+      "skill": "finance_recon_domain",
+      "baseline": 0,
+      "target": 2,
+      "post": 2,
+      "lift": 2,
+      "target_met": true
+    },
+    {
+      "skill": "data_quality",
+      "baseline": 1,
+      "target": 3,
+      "post": 1,
+      "lift": 0,
+      "target_met": false
+    },
+    {
+      "skill": "airflow",
+      "baseline": 1,
+      "target": 3,
+      "post": 3,
+      "lift": 2,
+      "target_met": true
+    },
+    {
+      "skill": "informatica",
+      "baseline": 0,
+      "target": 2,
+      "post": 2,
+      "lift": 2,
+      "target_met": true
+    },
+    {
+      "skill": "dbt",
+      "baseline": 0,
+      "target": 2,
+      "post": 2,
+      "lift": 2,
+      "target_met": true
+    }
+  ],
+  "mean_lift_levels": 1.83,
+  "gaps_closed": "5/6"
+}

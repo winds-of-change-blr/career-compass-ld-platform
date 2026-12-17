@@ -1,0 +1,63 @@
+{
+  "employee_id": "EMP1001",
+  "jd_ref": {
+    "jd_id": "JD-DE2",
+    "version": 2
+  },
+  "event_time": "2026-10-28T16:00:00+05:30",
+  "panel": [
+    {
+      "panelist": "P-17",
+      "round": "technical",
+      "recommendation": "hire",
+      "positives": [
+        {
+          "skill": "sql",
+          "rating": 5,
+          "note": "Excellent SQL and query tuning"
+        },
+        {
+          "skill": "spark",
+          "rating": 4,
+          "note": "Good PySpark fundamentals"
+        }
+      ],
+      "improvements": [
+        {
+          "skill": "airflow",
+          "severity": "medium",
+          "note": "Has only used cron; orchestration concepts shaky"
+        },
+        {
+          "skill": "data_quality",
+          "severity": "high",
+          "note": "No systematic data quality testing experience"
+        }
+      ]
+    },
+    {
+      "panelist": "P-22",
+      "round": "hiring_manager",
+      "recommendation": "hire",
+      "positives": [
+        {
+          "skill": "python",
+          "rating": 4,
+          "note": "Clean pandas code"
+        },
+        {
+          "skill": "sql",
+          "rating": 4,
+          "note": "Strong"
+        }
+      ],
+      "improvements": [
+        {
+          "skill": "stakeholder_communication",
+          "severity": "low",
+          "note": "Should structure updates for non-technical finance users"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "employee_id": "EMP1009",
+  "cycles": [
+    {
+      "cycle": "FY2025-26",
+      "cycle_end": "2026-03-31",
+      "finalised_at": "2026-05-12",
+      "rating": 4,
+      "active_months": 12,
+      "competencies": {
+        "technical_leadership": 2,
+        "design_reviews": 2
+      }
+    }
+  ]
+}

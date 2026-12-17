@@ -1,0 +1,17 @@
+ANANYA RAO
+Bengaluru | ananya.rao.personal@gmail.com | +91 98450 11223
+
+SUMMARY
+Data engineer with 3.5 years of experience building batch pipelines in Python and SQL on AWS.
+
+EXPERIENCE
+Data Engineer, Larkspur Analytics (Jan 2024 - Nov 2026)
+- Built PySpark pipelines on Databricks processing 40M rows/day into S3 and Redshift.
+- Designed a star schema for the merchant analytics mart; tuned Postgres queries (query tuning cut runtime 60%).
+- Scheduled jobs with cron and shell scripts; wrote basic row-count checks.
+- Worked with Git pull requests and code reviews.
+Data Analyst, Larkspur Analytics (Jun 2023 - Dec 2023)
+- SQL reporting for business users; pandas automation.
+
+SKILLS
+Python, pandas, SQL, PostgreSQL, Spark, Databricks, AWS S3, Glue, Redshift, Git, data modeling

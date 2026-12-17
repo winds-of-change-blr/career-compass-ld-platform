@@ -1,0 +1,5 @@
+KARTHIK S
+DOB: 14/03/1994 | Aadhaar: 4521 8890 2231 | PAN: ABCPK1234F
+Mobile: +91 90080 12345 | Address: 12, 4th Cross, Jakkur, Bengaluru 560064
+Data Engineer with 9 years of experience in Spark, Airflow and SQL.
+- Led a team migrating 300 Airflow DAGs; Spark performance tuning on EMR.

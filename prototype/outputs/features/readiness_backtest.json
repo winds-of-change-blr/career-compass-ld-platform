@@ -1,0 +1,41 @@
+{
+  "n_train": 3405,
+  "n_test": 2595,
+  "split": "temporal: as_of < 2025-08-01 | >= 2025-08-01",
+  "leaky": {
+    "blocked": true,
+    "auc_if_allowed": 0.999,
+    "error": "training request touches leakage-blocked columns ['post_training_score']: only known after the plan is executed"
+  },
+  "naive": {
+    "features": [
+      "appraisal_strength_zero_filled",
+      "promotion_readiness_gap",
+      "improvement_severity",
+      "jd_skill_coverage",
+      "hours_logged_last_quarter"
+    ],
+    "auc": 0.808,
+    "parity_leave": 0.483,
+    "parity_shift": 0.739
+  },
+  "fair": {
+    "features": [
+      "appraisal_strength",
+      "promotion_readiness_gap",
+      "improvement_severity",
+      "jd_skill_coverage"
+    ],
+    "auc": 0.797,
+    "mitigation": "registry-approved features + reweighing",
+    "parity_leave": 0.974,
+    "parity_shift": 0.903,
+    "coefficients": {
+      "appraisal_strength": 0.479,
+      "promotion_readiness_gap": -0.578,
+      "improvement_severity": -0.296,
+      "jd_skill_coverage": 0.239
+    }
+  },
+  "historical_label_parity_leave": 0.658
+}

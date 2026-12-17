@@ -1,0 +1,30 @@
+{
+  "business": {
+    "plan_relevance_traceable_hours_pct": 100.0,
+    "gap_coverage_pct": 100.0,
+    "plans_within_deadline_before_events": "3/3",
+    "skill_lift_after_training_SIMULATED": 1.83,
+    "skill_lift_gaps_closed_SIMULATED": "5/6"
+  },
+  "ml_ai": {
+    "rubric_clarity_pct": 100.0,
+    "readiness_auc_fair": 0.797,
+    "readiness_auc_if_leaky": 0.999,
+    "fairness_parity_leave_fair": 0.974,
+    "fairness_parity_leave_naive": 0.483,
+    "fairness_parity_shift_fair": 0.903,
+    "fairness_parity_shift_naive": 0.739,
+    "training_serving_skew": "0 mismatches (offline == online for all features)"
+  },
+  "nfr": {
+    "schedule_update_latency_ms_p95": 5.35,
+    "schedule_update_sla_ms": 2000,
+    "quarantine_recall": "7/7",
+    "quarantine_reason_accuracy": "7/7",
+    "false_quarantine": "0/3",
+    "pii_leaks_in_outputs": 0,
+    "auditability_items_with_lineage_pct": 100.0,
+    "idempotent_duplicate_events_ignored": 1,
+    "dead_lettered_events": 2
+  }
+}

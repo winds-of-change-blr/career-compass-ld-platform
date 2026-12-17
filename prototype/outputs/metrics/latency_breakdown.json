@@ -1,0 +1,12 @@
+{
+  "events_received": 7,
+  "per_event_handle_ms": [
+    3.66,
+    3.85,
+    5.59,
+    4.01
+  ],
+  "listener_total_ms": 25.08,
+  "sum_of_per_event_ms": 17.11,
+  "rendering_ms": 702.31
+}

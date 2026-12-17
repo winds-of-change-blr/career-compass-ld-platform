@@ -1,0 +1,51 @@
+{
+  "employee_id": "EMP1002",
+  "cycles": [
+    {
+      "cycle": "FY2024-25",
+      "cycle_end": "2025-03-31",
+      "finalised_at": "2025-05-10",
+      "rating": 4,
+      "active_months": 12,
+      "competencies": {
+        "technical_leadership": 2,
+        "design_reviews": 2,
+        "coaching_mentoring": 2,
+        "incident_management": 3,
+        "stakeholder_communication": 3,
+        "java": 4
+      }
+    },
+    {
+      "cycle": "FY2025-26",
+      "cycle_end": "2026-03-31",
+      "finalised_at": "2026-05-12",
+      "rating": 4,
+      "active_months": 9,
+      "note": "Approved parental leave Oct-Dec 2025; rating based on active months.",
+      "competencies": {
+        "technical_leadership": 2,
+        "design_reviews": 2,
+        "coaching_mentoring": 2,
+        "roadmap_estimation": 2,
+        "incident_management": 3,
+        "stakeholder_communication": 3,
+        "hiring_interviewing": 1,
+        "cost_optimization": 1,
+        "java": 4
+      }
+    },
+    {
+      "cycle": "H1 FY2026-27 mid-year",
+      "cycle_end": "2026-09-30",
+      "finalised_at": "2026-12-10",
+      "rating": 5,
+      "active_months": 6,
+      "note": "Finalised AFTER the 2026-12-01 nomination cut-off; must be excluded from nomination-time features.",
+      "competencies": {
+        "technical_leadership": 3,
+        "design_reviews": 3
+      }
+    }
+  ]
+}

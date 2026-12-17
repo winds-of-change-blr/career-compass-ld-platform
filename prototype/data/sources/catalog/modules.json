@@ -1,0 +1,686 @@
+[
+  {
+    "module_id": "M-ENG-105",
+    "title": "Git & pull-request workflow at Nimbus",
+    "skills": {
+      "git": 2
+    },
+    "hours": 2,
+    "prerequisites": [],
+    "rubric_template": "RB-KC",
+    "rubric_version": 1,
+    "reviewer_role": "manager",
+    "evaluation_task": "Open, review and merge a PR following the 24h review SLA",
+    "description": "Branching, PR templates, review etiquette, CI checks.",
+    "tracks": [
+      "onboarding"
+    ],
+    "skill_family": "engineering",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-DE-110",
+    "title": "Python data engineering essentials",
+    "skills": {
+      "python": 3
+    },
+    "hours": 4,
+    "prerequisites": [],
+    "rubric_template": "RB-LAB",
+    "rubric_version": 2,
+    "reviewer_role": "sme",
+    "evaluation_task": "Refactor a pandas job into a tested, typed module",
+    "description": "Packaging, typing, testing, logging for data jobs.",
+    "tracks": [
+      "onboarding",
+      "workstack_shift"
+    ],
+    "skill_family": "data",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-DE-101",
+    "title": "SQL performance for analytics",
+    "skills": {
+      "sql": 3
+    },
+    "hours": 4,
+    "prerequisites": [],
+    "rubric_template": "RB-LAB",
+    "rubric_version": 2,
+    "reviewer_role": "sme",
+    "evaluation_task": "Tune 3 slow warehouse queries with explain plans",
+    "description": "Indexes, partitions, explain plans.",
+    "tracks": [
+      "onboarding"
+    ],
+    "skill_family": "data",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-DE-201",
+    "title": "Airflow fundamentals",
+    "skills": {
+      "airflow": 2
+    },
+    "hours": 5,
+    "prerequisites": [
+      "M-DE-110"
+    ],
+    "rubric_template": "RB-LAB",
+    "rubric_version": 2,
+    "reviewer_role": "sme",
+    "evaluation_task": "Build a 4-task DAG with sensors and XCom",
+    "description": "DAGs, operators, sensors, scheduling, the Nimbus DAG naming convention.",
+    "tracks": [
+      "onboarding"
+    ],
+    "skill_family": "data",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-DE-202",
+    "title": "Production Airflow: SLAs, retries, backfills",
+    "skills": {
+      "airflow": 3
+    },
+    "hours": 6,
+    "prerequisites": [
+      "M-DE-201"
+    ],
+    "rubric_template": "RB-LAB",
+    "rubric_version": 2,
+    "reviewer_role": "sme",
+    "evaluation_task": "Ship the nightly settlement extract DAG with SLA-miss alerts, 3 retries and a documented backfill",
+    "description": "SLA misses, retries, idempotent tasks, backfills, alerting.",
+    "tracks": [
+      "onboarding"
+    ],
+    "skill_family": "data",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-DE-210",
+    "title": "Data quality testing with Great Expectations",
+    "skills": {
+      "data_quality": 3
+    },
+    "hours": 5,
+    "prerequisites": [
+      "M-DE-110"
+    ],
+    "rubric_template": "RB-LAB",
+    "rubric_version": 2,
+    "reviewer_role": "sme",
+    "evaluation_task": "Add an expectation suite (>=12 checks) gating the recon dataset; show a failing batch quarantined",
+    "description": "Expectation suites, checkpoints, data docs, quarantine patterns.",
+    "tracks": [
+      "onboarding"
+    ],
+    "skill_family": "data",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-DE-220",
+    "title": "dbt modelling on the warehouse",
+    "skills": {
+      "dbt": 2,
+      "data_modeling": 3
+    },
+    "hours": 6,
+    "prerequisites": [
+      "M-DE-101"
+    ],
+    "rubric_template": "RB-LAB",
+    "rubric_version": 2,
+    "reviewer_role": "sme",
+    "evaluation_task": "Model the settlement mart in dbt with tests and docs",
+    "description": "Sources, models, tests, snapshots.",
+    "tracks": [
+      "onboarding"
+    ],
+    "skill_family": "data",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-DE-230",
+    "title": "Spark performance tuning",
+    "skills": {
+      "spark": 3
+    },
+    "hours": 6,
+    "prerequisites": [
+      "M-DE-110"
+    ],
+    "rubric_template": "RB-LAB",
+    "rubric_version": 1,
+    "reviewer_role": "sme",
+    "evaluation_task": "Cut a skewed join job runtime by 40%",
+    "description": "Partitioning, skew, AQE, caching.",
+    "tracks": [
+      "onboarding"
+    ],
+    "skill_family": "data",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-OPS-150",
+    "title": "On-call & incident handling (Nimbus runbook)",
+    "skills": {
+      "incident_management": 3
+    },
+    "hours": 3,
+    "prerequisites": [],
+    "rubric_template": "RB-SHADOW",
+    "rubric_version": 1,
+    "reviewer_role": "sme",
+    "evaluation_task": "Shadow 2 on-call shifts then reverse-shadow 1 with a clean handoff note",
+    "description": "Paging, severity matrix, runbooks, handoffs, post-incident review for the nightly settlement batch.",
+    "tracks": [
+      "onboarding",
+      "promotion"
+    ],
+    "skill_family": "operations",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-LEG-160",
+    "title": "Legacy Informatica recon jobs: KT & reverse-shadow",
+    "skills": {
+      "informatica": 2
+    },
+    "hours": 4,
+    "prerequisites": [],
+    "rubric_template": "RB-SHADOW",
+    "rubric_version": 1,
+    "reviewer_role": "sme",
+    "evaluation_task": "Restart a late-file recon workflow in the lower environment unaided",
+    "description": "PowerCenter workflows, restart on late upstream file, known quirks of the legacy recon jobs.",
+    "tracks": [
+      "onboarding"
+    ],
+    "skill_family": "legacy",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-DOM-120",
+    "title": "Finance reconciliation & settlement domain basics",
+    "skills": {
+      "finance_recon_domain": 2
+    },
+    "hours": 3,
+    "prerequisites": [],
+    "rubric_template": "RB-KC",
+    "rubric_version": 1,
+    "reviewer_role": "sme",
+    "evaluation_task": "Pass a 20-question domain check (>=80%)",
+    "description": "Settlement cycles, ledgers, breaks, quarter-end close freeze.",
+    "tracks": [
+      "onboarding"
+    ],
+    "skill_family": "domain",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-BEH-130",
+    "title": "Stakeholder communication for data teams",
+    "skills": {
+      "stakeholder_communication": 3
+    },
+    "hours": 3,
+    "prerequisites": [],
+    "rubric_template": "RB-WRITTEN",
+    "rubric_version": 2,
+    "reviewer_role": "manager",
+    "evaluation_task": "Write two Monday reconciliation summaries accepted by finance controllers without rework",
+    "description": "Writing for non-technical finance stakeholders, status reports, presenting pipeline health at ops reviews.",
+    "tracks": [
+      "onboarding",
+      "promotion"
+    ],
+    "skill_family": "behavioural",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-LD-301",
+    "title": "Technical leadership foundations",
+    "skills": {
+      "technical_leadership": 3
+    },
+    "hours": 6,
+    "prerequisites": [],
+    "rubric_template": "RB-LEAD",
+    "rubric_version": 1,
+    "reviewer_role": "mentor",
+    "evaluation_task": "Lead one sprint's technical planning observed by mentor",
+    "description": "Setting direction, decision records, influence without authority.",
+    "tracks": [
+      "promotion"
+    ],
+    "skill_family": "leadership",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-LD-310",
+    "title": "Running design reviews & writing RFCs",
+    "skills": {
+      "design_reviews": 3
+    },
+    "hours": 5,
+    "prerequisites": [
+      "M-LD-301"
+    ],
+    "rubric_template": "RB-LEAD",
+    "rubric_version": 1,
+    "reviewer_role": "mentor",
+    "evaluation_task": "Author an RFC and facilitate its design review end-to-end",
+    "description": "RFC templates, review facilitation, trade-off records.",
+    "tracks": [
+      "promotion"
+    ],
+    "skill_family": "leadership",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-LD-320",
+    "title": "Coaching, mentoring & delegation",
+    "skills": {
+      "coaching_mentoring": 3
+    },
+    "hours": 5,
+    "prerequisites": [
+      "M-LD-301"
+    ],
+    "rubric_template": "RB-LEAD",
+    "rubric_version": 1,
+    "reviewer_role": "mentor",
+    "evaluation_task": "Delegate 3 hard tickets with coaching plans; reports rate support >=4/5",
+    "description": "GROW model, delegation ladder, feedback.",
+    "tracks": [
+      "promotion"
+    ],
+    "skill_family": "leadership",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-LD-330",
+    "title": "Structured hiring interviews (panel certification)",
+    "skills": {
+      "hiring_interviewing": 2
+    },
+    "hours": 4,
+    "prerequisites": [],
+    "rubric_template": "RB-SHADOW",
+    "rubric_version": 1,
+    "reviewer_role": "sme",
+    "evaluation_task": "Shadow 2 + reverse-shadow 1 panel with calibrated scorecard",
+    "description": "Structured interviews, bias mitigation, scorecards.",
+    "tracks": [
+      "promotion"
+    ],
+    "skill_family": "leadership",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-LD-340",
+    "title": "Roadmapping & estimation",
+    "skills": {
+      "roadmap_estimation": 3
+    },
+    "hours": 5,
+    "prerequisites": [
+      "M-LD-301"
+    ],
+    "rubric_template": "RB-LEAD",
+    "rubric_version": 1,
+    "reviewer_role": "mentor",
+    "evaluation_task": "Produce a 2-quarter roadmap with confidence-ranged estimates reviewed by PM",
+    "description": "Estimation, dependencies, roadmap trade-offs.",
+    "tracks": [
+      "promotion"
+    ],
+    "skill_family": "leadership",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-LD-350",
+    "title": "Incident commander certification",
+    "skills": {
+      "incident_management": 4
+    },
+    "hours": 4,
+    "prerequisites": [
+      "M-OPS-150"
+    ],
+    "rubric_template": "RB-SHADOW",
+    "rubric_version": 1,
+    "reviewer_role": "sme",
+    "evaluation_task": "Act as incident commander in a game-day drill",
+    "description": "Incident command, comms, blameless post-mortems.",
+    "tracks": [
+      "promotion"
+    ],
+    "skill_family": "operations",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-LD-360",
+    "title": "Cloud cost (FinOps) for leads",
+    "skills": {
+      "cost_optimization": 2
+    },
+    "hours": 4,
+    "prerequisites": [],
+    "rubric_template": "RB-WRITTEN",
+    "rubric_version": 2,
+    "reviewer_role": "sme",
+    "evaluation_task": "Write a cost-saving proposal memo for one service (baseline, levers, projected saving) and defend it to the SRE lead",
+    "description": "Cost allocation, rightsizing, unit economics.",
+    "tracks": [
+      "promotion"
+    ],
+    "skill_family": "platform",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-LD-370",
+    "title": "Executive stakeholder management",
+    "skills": {
+      "stakeholder_communication": 4
+    },
+    "hours": 4,
+    "prerequisites": [
+      "M-BEH-130"
+    ],
+    "rubric_template": "RB-WRITTEN",
+    "rubric_version": 2,
+    "reviewer_role": "mentor",
+    "evaluation_task": "Write and present a trade-off memo to product leadership",
+    "description": "Business framing, trade-offs, escalation.",
+    "tracks": [
+      "promotion"
+    ],
+    "skill_family": "behavioural",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-GA-401",
+    "title": "Python for Java engineers",
+    "skills": {
+      "python": 2
+    },
+    "hours": 5,
+    "prerequisites": [],
+    "rubric_template": "RB-LAB",
+    "rubric_version": 2,
+    "reviewer_role": "sme",
+    "evaluation_task": "Port a small Java utility to idiomatic, tested Python",
+    "description": "Python idioms, venvs, typing, pytest for Java developers.",
+    "tracks": [
+      "workstack_shift"
+    ],
+    "skill_family": "genai",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-GA-405",
+    "title": "Azure fundamentals (AZ-900 path)",
+    "skills": {
+      "azure": 2
+    },
+    "hours": 4,
+    "prerequisites": [],
+    "rubric_template": "RB-KC",
+    "rubric_version": 1,
+    "reviewer_role": "sme",
+    "evaluation_task": "Pass AZ-900 practice test >=80%",
+    "description": "Subscriptions, resource groups, identity, networking basics.",
+    "tracks": [
+      "workstack_shift"
+    ],
+    "skill_family": "cloud",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-GA-410",
+    "title": "Azure OpenAI service essentials",
+    "skills": {
+      "azure_openai": 2
+    },
+    "hours": 4,
+    "prerequisites": [
+      "M-GA-405",
+      "M-GA-401"
+    ],
+    "rubric_template": "RB-LAB",
+    "rubric_version": 2,
+    "reviewer_role": "sme",
+    "evaluation_task": "Call GPT-4o via Azure OpenAI with managed identity and token budgeting",
+    "description": "Deployments, quotas, content filters, SDKs.",
+    "tracks": [
+      "workstack_shift"
+    ],
+    "skill_family": "genai",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-GA-415",
+    "title": "Prompt engineering patterns",
+    "skills": {
+      "prompt_engineering": 3
+    },
+    "hours": 3,
+    "prerequisites": [
+      "M-GA-410"
+    ],
+    "rubric_template": "RB-LAB",
+    "rubric_version": 2,
+    "reviewer_role": "sme",
+    "evaluation_task": "Write a versioned prompt set with 10 test cases",
+    "description": "System prompts, few-shot, structured output, prompt versioning.",
+    "tracks": [
+      "workstack_shift"
+    ],
+    "skill_family": "genai",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-GA-420",
+    "title": "Embeddings & vector search",
+    "skills": {
+      "embeddings_vector_search": 3
+    },
+    "hours": 4,
+    "prerequisites": [
+      "M-GA-410"
+    ],
+    "rubric_template": "RB-LAB",
+    "rubric_version": 2,
+    "reviewer_role": "sme",
+    "evaluation_task": "Embed 500 policy chunks and report recall@5",
+    "description": "Chunking, embeddings, similarity, hybrid search.",
+    "tracks": [
+      "workstack_shift"
+    ],
+    "skill_family": "genai",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-GA-425",
+    "title": "Azure AI Search for RAG",
+    "skills": {
+      "azure_ai_search": 3
+    },
+    "hours": 4,
+    "prerequisites": [
+      "M-GA-420"
+    ],
+    "rubric_template": "RB-LAB",
+    "rubric_version": 2,
+    "reviewer_role": "sme",
+    "evaluation_task": "Build a vector + keyword hybrid index with semantic ranker",
+    "description": "Indexes, skillsets, vector fields, semantic ranking.",
+    "tracks": [
+      "workstack_shift"
+    ],
+    "skill_family": "genai",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-GA-430",
+    "title": "RAG patterns end-to-end (build lab)",
+    "skills": {
+      "rag": 3
+    },
+    "hours": 6,
+    "prerequisites": [
+      "M-GA-425",
+      "M-GA-415"
+    ],
+    "rubric_template": "RB-LAB",
+    "rubric_version": 2,
+    "reviewer_role": "sme",
+    "evaluation_task": "Answer 20 claims questions with citations",
+    "description": "Retrieval, grounding, citations, failure modes.",
+    "tracks": [
+      "workstack_shift"
+    ],
+    "skill_family": "genai",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-GA-440",
+    "title": "LLM evaluation & groundedness testing",
+    "skills": {
+      "llm_evaluation": 3
+    },
+    "hours": 4,
+    "prerequisites": [
+      "M-GA-430"
+    ],
+    "rubric_template": "RB-LAB",
+    "rubric_version": 2,
+    "reviewer_role": "sme",
+    "evaluation_task": "Ship an eval harness reporting groundedness >=0.8",
+    "description": "Eval sets, groundedness, regression tests.",
+    "tracks": [
+      "workstack_shift"
+    ],
+    "skill_family": "genai",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-GA-445",
+    "title": "Responsible AI: PII guardrails & content safety",
+    "skills": {
+      "responsible_ai": 3
+    },
+    "hours": 3,
+    "prerequisites": [
+      "M-GA-410"
+    ],
+    "rubric_template": "RB-LAB",
+    "rubric_version": 2,
+    "reviewer_role": "sme",
+    "evaluation_task": "Demonstrate PII redaction before prompts leave the tenant",
+    "description": "PII detection, content safety, data residency.",
+    "tracks": [
+      "workstack_shift"
+    ],
+    "skill_family": "genai",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-GA-450",
+    "title": "FastAPI service wrapper for the PoC",
+    "skills": {
+      "fastapi": 2
+    },
+    "hours": 3,
+    "prerequisites": [
+      "M-GA-430"
+    ],
+    "rubric_template": "RB-LAB",
+    "rubric_version": 2,
+    "reviewer_role": "sme",
+    "evaluation_task": "Expose the RAG chain as an authenticated FastAPI endpoint",
+    "description": "FastAPI, pydantic, auth, OpenAPI.",
+    "tracks": [
+      "workstack_shift"
+    ],
+    "skill_family": "genai",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-GA-460",
+    "title": "Demo storytelling for PoCs",
+    "skills": {
+      "demo_storytelling": 3
+    },
+    "hours": 2,
+    "prerequisites": [
+      "M-GA-430"
+    ],
+    "rubric_template": "RB-POCDEMO",
+    "rubric_version": 1,
+    "reviewer_role": "poc_lead",
+    "evaluation_task": "Run the PoC demo dry-run scored by PoC lead and architect",
+    "description": "Narrative, live-demo risk management, success metrics.",
+    "tracks": [
+      "workstack_shift"
+    ],
+    "skill_family": "behavioural",
+    "version": 1,
+    "status": "active"
+  },
+  {
+    "module_id": "M-PL-470",
+    "title": "AKS deployment basics",
+    "skills": {
+      "kubernetes": 2
+    },
+    "hours": 5,
+    "prerequisites": [],
+    "rubric_template": "RB-LAB",
+    "rubric_version": 2,
+    "reviewer_role": "sme",
+    "evaluation_task": "Deploy the FastAPI service to AKS with health probes",
+    "description": "Deployments, services, probes, secrets.",
+    "tracks": [
+      "workstack_shift"
+    ],
+    "skill_family": "platform",
+    "version": 1,
+    "status": "active"
+  }
+]

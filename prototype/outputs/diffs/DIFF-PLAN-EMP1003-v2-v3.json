@@ -1,0 +1,149 @@
+{
+  "diff_id": "DIFF-PLAN-EMP1003-v2-v3",
+  "event": {
+    "event_id": "EVT-9006",
+    "employee_id": "EMP1003",
+    "event_type": "capacity_increase",
+    "start": "2026-12-21",
+    "end": "2027-01-19",
+    "weekly_learning_hours": 12,
+    "approved_by": "MGR-410 (Rahul Menon)",
+    "reason": "Manager accepted escalation option 1 after EVT-9003",
+    "emitted_at": "2026-12-21T17:00:00+05:30",
+    "source": "plan_approval_ui"
+  },
+  "modules": [
+    {
+      "module_id": "M-GA-405",
+      "change": "FROZEN_COMPLETED",
+      "status": "COMPLETED",
+      "old_start": "2026-12-14",
+      "new_start": "2026-12-14",
+      "old_end": "2026-12-15",
+      "new_end": "2026-12-15",
+      "old_checkpoint": "2026-12-15",
+      "new_checkpoint": "2026-12-15",
+      "checkpoint_shift_days": 0
+    },
+    {
+      "module_id": "M-GA-401",
+      "change": "FROZEN_AWAITING_EVALUATION",
+      "status": "AWAITING_EVALUATION",
+      "old_start": "2026-12-16",
+      "new_start": "2026-12-16",
+      "old_end": "2026-12-18",
+      "new_end": "2026-12-18",
+      "old_checkpoint": "2026-12-21",
+      "new_checkpoint": "2026-12-21",
+      "checkpoint_shift_days": 0
+    },
+    {
+      "module_id": "M-GA-410",
+      "change": "UNCHANGED",
+      "status": "SCHEDULED",
+      "old_start": "2026-12-22",
+      "new_start": "2026-12-22",
+      "old_end": "2026-12-23",
+      "new_end": "2026-12-23",
+      "old_checkpoint": "2026-12-24",
+      "new_checkpoint": "2026-12-24",
+      "checkpoint_shift_days": 0
+    },
+    {
+      "module_id": "M-GA-415",
+      "change": "UNCHANGED",
+      "status": "SCHEDULED",
+      "old_start": "2026-12-28",
+      "new_start": "2026-12-28",
+      "old_end": "2026-12-29",
+      "new_end": "2026-12-29",
+      "old_checkpoint": "2026-12-30",
+      "new_checkpoint": "2026-12-30",
+      "checkpoint_shift_days": 0
+    },
+    {
+      "module_id": "M-GA-420",
+      "change": "SHIFTED",
+      "status": "SCHEDULED",
+      "old_start": "2026-12-29",
+      "new_start": "2026-12-29",
+      "old_end": "2026-12-31",
+      "new_end": "2026-12-30",
+      "old_checkpoint": "2027-01-04",
+      "new_checkpoint": "2026-12-31",
+      "checkpoint_shift_days": -4
+    },
+    {
+      "module_id": "M-GA-445",
+      "change": "UNCHANGED",
+      "status": "SCHEDULED",
+      "old_start": "2026-12-31",
+      "new_start": "2026-12-30",
+      "old_end": "2027-01-04",
+      "new_end": "2027-01-04",
+      "old_checkpoint": "2027-01-05",
+      "new_checkpoint": "2027-01-05",
+      "checkpoint_shift_days": 0
+    },
+    {
+      "module_id": "M-GA-425",
+      "change": "SHIFTED",
+      "status": "SCHEDULED",
+      "old_start": "2027-01-05",
+      "new_start": "2027-01-04",
+      "old_end": "2027-01-06",
+      "new_end": "2027-01-05",
+      "old_checkpoint": "2027-01-07",
+      "new_checkpoint": "2027-01-06",
+      "checkpoint_shift_days": -1
+    },
+    {
+      "module_id": "M-GA-430",
+      "change": "SHIFTED",
+      "status": "SCHEDULED",
+      "old_start": "2027-01-08",
+      "new_start": "2027-01-07",
+      "old_end": "2027-01-12",
+      "new_end": "2027-01-11",
+      "old_checkpoint": "2027-01-13",
+      "new_checkpoint": "2027-01-12",
+      "checkpoint_shift_days": -1
+    },
+    {
+      "module_id": "M-GA-440",
+      "change": "SHIFTED",
+      "status": "SCHEDULED",
+      "old_start": "2027-01-15",
+      "new_start": "2027-01-13",
+      "old_end": "2027-01-18",
+      "new_end": "2027-01-15",
+      "old_checkpoint": "2027-01-19",
+      "new_checkpoint": "2027-01-18",
+      "checkpoint_shift_days": -1
+    },
+    {
+      "module_id": "M-GA-450",
+      "change": "SHIFTED",
+      "status": "SCHEDULED",
+      "old_start": "2027-01-19",
+      "new_start": "2027-01-15",
+      "old_end": "2027-01-20",
+      "new_end": "2027-01-18",
+      "old_checkpoint": "2027-01-21",
+      "new_checkpoint": "2027-01-19",
+      "checkpoint_shift_days": -2
+    }
+  ],
+  "old_completion": "2027-01-21",
+  "new_completion": "2027-01-19",
+  "old_deadline": "2027-01-19",
+  "new_deadline": "2027-01-19",
+  "deadline_risk_before": true,
+  "deadline_risk_after": false,
+  "prerequisites_preserved": true,
+  "latency_ms": 4.01,
+  "escalation": null,
+  "backlog": [
+    "M-GA-460"
+  ]
+}

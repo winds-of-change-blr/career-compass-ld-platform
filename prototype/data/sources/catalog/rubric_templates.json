@@ -1,0 +1,169 @@
+[
+  {
+    "rubric_id": "RB-LAB",
+    "version": 1,
+    "status": "superseded",
+    "task_type": "hands_on_lab",
+    "criteria": [
+      {
+        "name": "Correctness",
+        "weight": 0.6
+      },
+      {
+        "name": "Code quality",
+        "weight": 0.4
+      }
+    ],
+    "pass_threshold_pct": 60
+  },
+  {
+    "rubric_id": "RB-LAB",
+    "version": 2,
+    "status": "active",
+    "task_type": "hands_on_lab",
+    "criteria": [
+      {
+        "name": "Functional correctness",
+        "weight": 0.4,
+        "evidence": "task output / test run"
+      },
+      {
+        "name": "Code quality & readability",
+        "weight": 0.2,
+        "evidence": "PR diff"
+      },
+      {
+        "name": "Testing & validation",
+        "weight": 0.2,
+        "evidence": "tests / checks added"
+      },
+      {
+        "name": "Explanation of design choices",
+        "weight": 0.2,
+        "evidence": "5-min walkthrough"
+      }
+    ],
+    "scale": "1-4 (1 not yet, 2 developing, 3 meets, 4 exceeds)",
+    "pass_threshold_pct": 70
+  },
+  {
+    "rubric_id": "RB-SHADOW",
+    "version": 1,
+    "status": "active",
+    "task_type": "shadow_and_reverse_shadow",
+    "criteria": [
+      {
+        "name": "Follows runbook steps",
+        "weight": 0.4,
+        "evidence": "shift log"
+      },
+      {
+        "name": "Correct escalation decisions",
+        "weight": 0.3,
+        "evidence": "reviewer observation"
+      },
+      {
+        "name": "Handoff note quality",
+        "weight": 0.3,
+        "evidence": "handoff note"
+      }
+    ],
+    "scale": "1-4",
+    "pass_threshold_pct": 75
+  },
+  {
+    "rubric_id": "RB-KC",
+    "version": 1,
+    "status": "active",
+    "task_type": "knowledge_check",
+    "criteria": [
+      {
+        "name": "Quiz score",
+        "weight": 1.0,
+        "evidence": "LMS quiz"
+      }
+    ],
+    "scale": "percent",
+    "pass_threshold_pct": 80
+  },
+  {
+    "rubric_id": "RB-WRITTEN",
+    "version": 2,
+    "status": "active",
+    "task_type": "written_artifact",
+    "criteria": [
+      {
+        "name": "Clarity & structure",
+        "weight": 0.35,
+        "evidence": "artifact"
+      },
+      {
+        "name": "Accuracy",
+        "weight": 0.35,
+        "evidence": "artifact vs source data"
+      },
+      {
+        "name": "Audience fit",
+        "weight": 0.3,
+        "evidence": "stakeholder acceptance"
+      }
+    ],
+    "scale": "1-4",
+    "pass_threshold_pct": 70
+  },
+  {
+    "rubric_id": "RB-LEAD",
+    "version": 1,
+    "status": "active",
+    "task_type": "observed_leadership_practice",
+    "criteria": [
+      {
+        "name": "Outcome achieved",
+        "weight": 0.35,
+        "evidence": "artifact / decision record"
+      },
+      {
+        "name": "Process & facilitation",
+        "weight": 0.35,
+        "evidence": "mentor observation"
+      },
+      {
+        "name": "Stakeholder / team feedback",
+        "weight": 0.3,
+        "evidence": "pulse survey"
+      }
+    ],
+    "scale": "1-4",
+    "pass_threshold_pct": 75
+  },
+  {
+    "rubric_id": "RB-POCDEMO",
+    "version": 1,
+    "status": "active",
+    "task_type": "poc_demo",
+    "criteria": [
+      {
+        "name": "Working end-to-end demo",
+        "weight": 0.35,
+        "evidence": "live demo"
+      },
+      {
+        "name": "Groundedness >= 0.8 on eval set",
+        "weight": 0.25,
+        "evidence": "eval report"
+      },
+      {
+        "name": "PII guardrails demonstrated",
+        "weight": 0.2,
+        "evidence": "redaction test"
+      },
+      {
+        "name": "Narrative & success metrics",
+        "weight": 0.2,
+        "evidence": "panel scoring"
+      }
+    ],
+    "scale": "1-4",
+    "pass_threshold_pct": 75
+  }
+]

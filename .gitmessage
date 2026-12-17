@@ -1,0 +1,38 @@
+
+
+# <type>(<scope>): <subject>
+#
+# <body>
+#
+# <footer>
+#
+# ---------------------------------------------------------------------
+# Conventional Commits (https://www.conventionalcommits.org)
+#
+# type    (required)
+#   feat      new feature
+#   fix       bug fix
+#   docs      documentation or report only
+#   style     formatting, no code change
+#   refactor  code change that neither fixes a bug nor adds a feature
+#   perf      performance improvement
+#   test      adding or fixing tests
+#   build     build system or dependencies (pyproject, uv.lock)
+#   ci        CI configuration
+#   chore     other maintenance
+#   data      synthetic datasets or fixtures
+#
+# scope   (optional) pipeline stage or area, e.g.
+#   ingestion, quality-gates, feature-store, generation,
+#   scheduling, orchestration, cli, config, docs, report
+#
+# subject imperative mood, lower case, no full stop, max ~72 chars
+#   e.g. feat(scheduling): add weekly capacity constraint
+#
+# body    what and why (not how); wrap at 72 chars
+#
+# footer  issue refs and breaking changes, e.g.
+#   Closes #12
+#   BREAKING CHANGE: feature store schema renamed skill_id to skill_key
+#
+# Lines starting with # are ignored.

@@ -1,0 +1,4 @@
+LAKSHMI IYER
+Engineer with 6 years of experience.
+- Built Python and SQL batch pipelines on AWS; Git pull requests.
+Skills: Python, SQL, Spark, AWS, Git
