@@ -10,6 +10,8 @@ change comes in (leave, a release crunch, a PoC deadline moving) it re-plans onl
 affected and saves the result as a new plan version with a timeline diff. All data is synthetic,
 and every plan is a draft that a manager or SME approves.
 
+#streamlit link
+
 **Live demo app:** _link coming soon (Streamlit Community Cloud)_
 
 The full write-up is in [Architecture_and_Pipeline_Report.pdf](Architecture_and_Pipeline_Report.pdf).
