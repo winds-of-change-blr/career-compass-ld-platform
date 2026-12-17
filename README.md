@@ -7,7 +7,7 @@ records for three situations (a new hire, an internal promotion, and someone mov
 checks the data against quality gates, builds features, and drafts a training plan in
 prerequisite order with evaluation criteria and a reviewer for every module. When a schedule
 change comes in (leave, a release crunch, a PoC deadline moving) it re-plans only what is
-affected and saves the result as a new plan version with a timeline diff. All data is synthetic,
+affected and saves the result as a new plan version with a timeline difference. All data is synthetic,
 and every plan is a draft that a manager or SME approves.
 
 #streamlit link
