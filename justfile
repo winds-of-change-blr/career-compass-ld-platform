@@ -52,7 +52,7 @@ figures: run
 report: figures
     cd prototype && PYTHONPATH=src {{py}} tools/build_report.py
 
-# Demo walkthrough from DEMO_SCRIPT.md: full run, gate matrix, a plan, a schedule event
+# Demo walkthrough: full run, gate matrix, a plan, a schedule event
 demo: run
     just run gates
     just run plan EMP1003

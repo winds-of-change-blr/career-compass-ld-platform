@@ -18,7 +18,6 @@ and every plan is a draft that a manager or SME approves.
 | Demo video and submission files (OneDrive) | [Open the OneDrive folder](https://wilpbitspilaniacin0-my.sharepoint.com/:f:/g/personal/2025ac05239_wilp_bits-pilani_ac_in/IgChGCKZgUuvSZJUUrltXgiKAU0A-DIu0m3qd9qRpn2TZ88?e=O9lrkM) |
 | Source code (GitHub) | https://github.com/winds-of-change-blr/career-compass-ld-platform |
 | Report (PDF) | [Architecture_and_Pipeline_Report.pdf](Architecture_and_Pipeline_Report.pdf) |
-| Demo script | [DEMO_SCRIPT.md](DEMO_SCRIPT.md) |
 
 The full write-up is in [Architecture_and_Pipeline_Report.pdf](Architecture_and_Pipeline_Report.pdf).
 For the code in detail (stages, CLI, scenarios, conventions) see [prototype/README.md](prototype/README.md).
@@ -31,7 +30,6 @@ For the code in detail (stages, CLI, scenarios, conventions) see [prototype/READ
 | `prototype/outputs/` | Outputs from a full run: plans, diffs, quality report, features, drift, metrics, run manifests |
 | `app/` | Streamlit demo app on top of the pipeline (`just app`) |
 | `Architecture_and_Pipeline_Report.pdf` | The report |
-| `DEMO_SCRIPT.md` | Script for the demo video (under 5 minutes) |
 | `justfile` | Shortcuts for everything below |
 
 ## Setup
@@ -57,7 +55,7 @@ just check    # lint, type check and tests
 | `just run view-as sme_assessor` | What one role is allowed to see |
 | `just run features EMP1003` | The online feature vector |
 | `just run erase EMP1002 --sandbox` | DPDP erasure on a copy, with a verification scan |
-| `just demo` | The walkthrough from `DEMO_SCRIPT.md` |
+| `just demo` | A short walkthrough: full run, gate matrix, a plan and a schedule event |
 | `just test`, `just lint` | Tests, and lint plus type check |
 | `just data`, `just figures`, `just report` | Rebuild the synthetic data, the report figures, the report PDF |
 | `just clean` | Removes caches, the lakehouse and the app workspace |
