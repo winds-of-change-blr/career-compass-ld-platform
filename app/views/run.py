@@ -2,11 +2,20 @@
 
 import pandas as pd
 import streamlit as st
-from common import OUT, colour_status, dag_results, has_run, ldp, read, reset_workspace, show_cli
+from common import (
+    OUT,
+    colour_status,
+    dag_results,
+    has_run,
+    ldp,
+    read,
+    reset_workspace,
+    show_cli,
+)
 
 st.title("Run the pipeline")
 st.write(
-    "One click runs Vishal's full DAG (`ldp run`) on a fresh lakehouse: ingestion, quality gates, "
+    "One click runs full DAG (`ldp run`) on a fresh lakehouse: ingestion, quality gates, "
     "Silver, the OLAP / vector / OLTP stores, the feature store, the readiness backtest, plans, "
     "the schedule-event listener, RBAC views, drift, metrics and the DPDP erasure example."
 )
@@ -47,7 +56,9 @@ if metrics:
     for col, (group, values) in zip(st.columns(3), metrics.items(), strict=False):
         col.markdown(f"**{group.replace('_', ' ').title()}**")
         col.dataframe(
-            pd.DataFrame({"metric": list(values), "value": [str(v) for v in values.values()]}),
+            pd.DataFrame(
+                {"metric": list(values), "value": [str(v) for v in values.values()]}
+            ),
             hide_index=True,
             width="stretch",
         )
