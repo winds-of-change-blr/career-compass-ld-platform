@@ -10,9 +10,15 @@ change comes in (leave, a release crunch, a PoC deadline moving) it re-plans onl
 affected and saves the result as a new plan version with a timeline difference. All data is synthetic,
 and every plan is a draft that a manager or SME approves.
 
-#streamlit link
+## Links
 
-**Live demo app:** _link coming soon (Streamlit Community Cloud)_
+| What | Link |
+|---|---|
+| Live demo app (Streamlit) | https://career-compass-ld-platform.streamlit.app/ |
+| Demo video and submission files (OneDrive) | [Open the OneDrive folder](https://wilpbitspilaniacin0-my.sharepoint.com/:f:/g/personal/2025ac05239_wilp_bits-pilani_ac_in/IgChGCKZgUuvSZJUUrltXgiKAU0A-DIu0m3qd9qRpn2TZ88?e=O9lrkM) |
+| Source code (GitHub) | https://github.com/winds-of-change-blr/career-compass-ld-platform |
+| Report (PDF) | [Architecture_and_Pipeline_Report.pdf](Architecture_and_Pipeline_Report.pdf) |
+| Demo script | [DEMO_SCRIPT.md](DEMO_SCRIPT.md) |
 
 The full write-up is in [Architecture_and_Pipeline_Report.pdf](Architecture_and_Pipeline_Report.pdf).
 For the code in detail (stages, CLI, scenarios, conventions) see [prototype/README.md](prototype/README.md).
@@ -73,8 +79,8 @@ the first page starts again from scratch.
 
 ### Hosting the app
 
-The app is deployed on [Streamlit Community Cloud](https://share.streamlit.io) straight from this
-repository: main file `app/main.py`, Python 3.12, dependencies from `requirements.txt` (which
+The app is live at https://career-compass-ld-platform.streamlit.app/. It is deployed on
+[Streamlit Community Cloud](https://share.streamlit.io) straight from this repository: main file `app/main.py`, Python 3.12, dependencies from `requirements.txt` (which
 installs `prototype/` plus Streamlit). Every push to `main` redeploys it.
 
 ## Team
